@@ -1,0 +1,3503 @@
+{
+    "1": {
+        "url": "https://www.mubawab.ma/fr/a/7927224/appartements-meubl%C3%A9es-en-location-a-la-marina-d-agadir",
+        "price": 900.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 92,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "0": {
+        "url": "https://www.mubawab.ma/fr/a/8381185/appartement-%C3%A0-louer-haut-founty-agadir-meubl%C3%A9e",
+        "price": 12000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 98,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "4": {
+        "url": "https://www.mubawab.ma/fr/a/8378884/joli-appartement-r%C3%A9nov%C3%A9-2-chambres-quartier-founti",
+        "price": 8500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 84,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "2": {
+        "url": "https://www.mubawab.ma/fr/a/8241963/villa-a-vendre-quartier-hupp%C3%A9-sanaba-ou-fonty",
+        "price": 7300000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 45,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "7": {
+        "url": "https://www.mubawab.ma/fr/a/8376075/appartement-vide-type-3-r%C3%A9sidence-jardin-de-sous-hay-mohammadi-agadir",
+        "price": 5850.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 90,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "5": {
+        "url": "https://www.mubawab.ma/fr/a/8379184/charmant-app-r%C3%A9nov%C3%A9-centre-ville-avec-4-chambres",
+        "price": 10000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 1,
+        "house_size": 105,
+        "district": "Boutchakat",
+        "city": "Agadir"
+    },
+    "6": {
+        "url": "https://www.mubawab.ma/fr/a/8384524/appartement-vide-%C3%A0-location-longue-dur%C3%A9e",
+        "price": 7500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 0,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "3": {
+        "url": "https://www.mubawab.ma/fr/a/8295258/appartement-meubl%C3%A9-location-%C3%A0-hay-mohammadi",
+        "price": 7000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 150,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "8": {
+        "url": "https://www.mubawab.ma/fr/a/8379079/maison-%C3%A0-louer-par-nuit%C3%A9",
+        "price": 200.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 56,
+        "district": "Amicales",
+        "city": "Agadir"
+    },
+    "10": {
+        "url": "https://www.mubawab.ma/fr/a/8375275/%C3%A0-louer-appartement-vide-de-75-m%C2%B2",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 75,
+        "district": "Ville Nouvelle",
+        "city": "Agadir"
+    },
+    "11": {
+        "url": "https://www.mubawab.ma/fr/a/8341100/location-d-un-appartement-%C3%A0-hay-al-farah-superficie-65-m%C2%B2-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "9": {
+        "url": "https://www.mubawab.ma/fr/a/8376787/appartement-%C3%A0-louer-%C3%A0-hay-salam",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "14": {
+        "url": "https://www.mubawab.ma/fr/a/7767163/%E2%80%8B-appartement-%C3%A0-louer-%C3%A0-hay-mohammadi",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "13": {
+        "url": "https://www.mubawab.ma/fr/a/7978584/appartement-%C3%A0-louer-agadir-hay-salam-%C3%A9tudiants",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 66,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "12": {
+        "url": "https://www.mubawab.ma/fr/a/8109741/hay-salam-agadir-maroc",
+        "price": 275.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "15": {
+        "url": "https://www.mubawab.ma/fr/a/8384510/pour-les-familles-et-les-couples-mari%C3%A9s",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "16": {
+        "url": "https://www.mubawab.ma/fr/a/8363729/spacieux-appartement-neuf-2-ch-jolie-prestation",
+        "price": 6500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 125,
+        "district": "Hay Dakhla",
+        "city": "Agadir"
+    },
+    "17": {
+        "url": "https://www.mubawab.ma/fr/a/8384276/appartement-%C3%A0-louer-%C3%A0-haut-founty-superficie-75-m%C2%B2-bien-meubl%C3%A9",
+        "price": 9000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 75,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "18": {
+        "url": "https://www.mubawab.ma/fr/a/8380323/appartement-%C3%A0-agadir-whatsapp-uniquement",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 95,
+        "district": "Riad Salam",
+        "city": "Agadir"
+    },
+    "19": {
+        "url": "https://www.mubawab.ma/fr/a/8383992/appartement-meubl%C3%A9-%C3%A0-louer-60m2-cit%C3%A9-el-houda-agad",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "22": {
+        "url": "https://www.mubawab.ma/fr/a/8383633/superbe-appartement-%C3%A0-louer-longue-dur%C3%A9e-%C3%A0-hay-mohammadi-surface-de-90-m%C2%B2-bien-meubl%C3%A9",
+        "price": 8000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "21": {
+        "url": "https://www.mubawab.ma/fr/a/8264968/bel-appartement-en-location-%C3%A0-hay-houda-2-belles-chambres-meubl%C3%A9",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 78,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "25": {
+        "url": "https://www.mubawab.ma/fr/a/8370865/appart-spacieux-bel-emplacement",
+        "price": 600.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "26": {
+        "url": "https://www.mubawab.ma/fr/a/8382910/appartement-non-meubl%C3%A9-%C3%A0-louer-%C3%A0-hay-mohammadi",
+        "price": 7500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 112,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "27": {
+        "url": "https://www.mubawab.ma/fr/a/8369212/grand-appartement-avec-vue-panoramique-sur-la",
+        "price": 575.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "28": {
+        "url": "https://www.mubawab.ma/fr/a/8363412/location-villa-familiale-de-standing-%C3%A0-bensergao",
+        "price": 22000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 2,
+        "house_size": 200,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "29": {
+        "url": "https://www.mubawab.ma/fr/a/8382356/location-d-un-appartement-%C3%A0-riad-salam-2-belles-chambres-bien-meubl%C3%A9",
+        "price": 9500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Riad Salam",
+        "city": "Agadir"
+    },
+    "31": {
+        "url": "https://www.mubawab.ma/fr/a/8382086/appartement-3-chambres-%C3%A0-louer-%C3%A0-agadir-founty",
+        "price": 12000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "30": {
+        "url": "https://www.mubawab.ma/fr/a/8382137/magnifique-villa-%C3%A0-louer-longue-dur%C3%A9e-%C3%A0-agadir",
+        "price": 30000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 3,
+        "house_size": 160,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "32": {
+        "url": "https://www.mubawab.ma/fr/a/7805684/bel-appartement-moderne-3ch-centre-ville",
+        "price": 8500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 130,
+        "district": "Ville Nouvelle",
+        "city": "Agadir"
+    },
+    "33": {
+        "url": "https://www.mubawab.ma/fr/a/8118864/belle-villa-neuve-moderne-de-452m2-%C3%A0-louer",
+        "price": 27000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 452,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "36": {
+        "url": "https://www.mubawab.ma/fr/a/8381776/appartement-en-location-%C3%A0-founti-2-belles-chambres-meubl%C3%A9",
+        "price": 13000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 90,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "34": {
+        "url": "https://www.mubawab.ma/fr/a/8318113/superbe-appartement-145-m%C2%B2-avec-vue-mer-montagne",
+        "price": 7200.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 145,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "38": {
+        "url": "https://www.mubawab.ma/fr/a/8004571/appartement-meubl%C3%A9-en-location-longue-dur%C3%A9e",
+        "price": 4300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 74,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "35": {
+        "url": "https://www.mubawab.ma/fr/a/8032809/villa-de-400m2-a-louer-neuve-a-iligh",
+        "price": 20000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 3,
+        "house_size": 400,
+        "district": "Illigh",
+        "city": "Agadir"
+    },
+    "37": {
+        "url": "https://www.mubawab.ma/fr/a/8381737/appartement-2-chambres-%C3%A0-la-location-hay-mohammadi",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 84,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "39": {
+        "url": "https://www.mubawab.ma/fr/a/8381576/location-d-un-appartement-%C3%A0-hay-salam-2-chambres-meubl%C3%A9",
+        "price": 250.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "40": {
+        "url": "https://www.mubawab.ma/fr/a/8375944/villa-quartier-anza",
+        "price": 15000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 3,
+        "house_size": 160,
+        "district": "Zone Industrielle Agadir",
+        "city": "Agadir"
+    },
+    "43": {
+        "url": "https://www.mubawab.ma/fr/a/8378067/appartement-%C3%A0-louer-%C3%A0-hay-salam",
+        "price": 300.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 50,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "41": {
+        "url": "https://www.mubawab.ma/fr/a/8381189/appartement-a-louer-meubl%C3%A9e-3-chambres-riad-salam",
+        "price": 9000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 140,
+        "district": "Riad Salam",
+        "city": "Agadir"
+    },
+    "42": {
+        "url": "https://www.mubawab.ma/fr/a/8221754/luxury-villa-with-pool-in-agadir",
+        "price": 25000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 3,
+        "house_size": 450,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "47": {
+        "url": "https://www.mubawab.ma/fr/a/8243376/apprtm-%C3%A0-louer",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 64,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "45": {
+        "url": "https://www.mubawab.ma/fr/a/8329218/joli-dernier-%C3%A9tage-meubl%C3%A9-terrasse-quartier-souk",
+        "price": 5900.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 55,
+        "district": "Amsernate",
+        "city": "Agadir"
+    },
+    "44": {
+        "url": "https://www.mubawab.ma/fr/a/8174547/appartement-%C3%A0-louer",
+        "price": 300.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 50,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "46": {
+        "url": "https://www.mubawab.ma/fr/a/8380996/studio-appartement-long-dure-founty",
+        "price": 7000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "48": {
+        "url": "https://www.mubawab.ma/fr/a/8216531/bel-appartement-en-location-%C3%A0-hay-salam-superficie-55-m%C2%B2-salon-traditionnel-et-porte-blind%C3%A9e",
+        "price": 200.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 55,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "50": {
+        "url": "https://www.mubawab.ma/fr/a/8380813/%C3%A0-louer-%E2%80%93-superbe-villa-vide-avec-piscine",
+        "price": 17000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 4,
+        "house_size": 490,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "51": {
+        "url": "https://www.mubawab.ma/fr/a/8380816/appartement-neuf-%C3%A0-louer",
+        "price": 8000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 89,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "52": {
+        "url": "https://www.mubawab.ma/fr/a/8380716/a-louer-avec-belle-vue-sur-la-mer-agadir-bien-equipe-parking-gratuit",
+        "price": 600.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "54": {
+        "url": "https://www.mubawab.ma/fr/a/8380509/%D8%B4%D9%82%D8%A9-%D9%84%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1-%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9-%D9%85%D9%81%D8%B1%D9%88%D8%B4%D8%A9-appartement-meubl%C3%A9-%C3%A0-louer-%E2%80%93-centre-ville",
+        "price": 7500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 120,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "53": {
+        "url": "https://www.mubawab.ma/fr/a/8369350/appartement-%C3%A0-louer-119-m%C2%B2-hassan-ii",
+        "price": 13500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 119,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "55": {
+        "url": "https://www.mubawab.ma/fr/a/8380508/appartement-meubl%C3%A9-%C3%A0-louer-%E2%80%93-hay-salam-7000",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 100,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "56": {
+        "url": "https://www.mubawab.ma/fr/a/8380504/appartement-%C3%A0-louer-%E2%80%93-av-des-far-6500",
+        "price": 6500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "57": {
+        "url": "https://www.mubawab.ma/fr/a/8377196/louez-cet-appartement-%C3%A0-ihchach-surface-totale-60-m%C2%B2-meubl%C3%A9",
+        "price": 4000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Ihchach",
+        "city": "Agadir"
+    },
+    "59": {
+        "url": "https://www.mubawab.ma/fr/a/8364126/appartemet-meuble-alouer-par-jour",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "62": {
+        "url": "https://www.mubawab.ma/fr/a/8335167/appartement-meuble-%C3%A0-louer-%C3%A0-hay-mohammadi",
+        "price": 3500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "61": {
+        "url": "https://www.mubawab.ma/fr/a/8379981/appartement-%C3%A0-louer-55-m%C2%B2-2-chambres-hay-mohammadi-agadir",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 55,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "60": {
+        "url": "https://www.mubawab.ma/fr/a/8302033/maison-familiale-%C3%A0-talborjt-agadir",
+        "price": 14000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 2,
+        "house_size": 175,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "64": {
+        "url": "https://www.mubawab.ma/fr/a/8379311/appartement-%C3%A0-louer-dans-le-quartier-huda-3-belles-chambres-gardien-et-climatisation",
+        "price": 700.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "66": {
+        "url": "https://www.mubawab.ma/fr/a/8018231/bel-appartement-a-louer-de-90m2-meubl%C3%A9-a-founti",
+        "price": 9000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 90,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "65": {
+        "url": "https://www.mubawab.ma/fr/a/8379309/bel-appartement-%C3%A0-louer-%C3%A0-fonte-3-belles-chambres-meubl%C3%A9",
+        "price": 800.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "67": {
+        "url": "https://www.mubawab.ma/fr/a/8371350/appartement-meuble-a-louer-par-jour-pour-les-famil",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "69": {
+        "url": "https://www.mubawab.ma/fr/a/8378385/superbe-appartement-%C3%A0-louer-par-jour-%C3%A0-anza",
+        "price": 700.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "68": {
+        "url": "https://www.mubawab.ma/fr/a/8378575/appartement-meubl%C3%A9-%C3%A0-louer-%C3%A0-hay-salam",
+        "price": 111111000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 84,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "70": {
+        "url": "https://www.mubawab.ma/fr/a/8378363/superbe-appartement-%C3%A0-louer-par-jour-5-grandes-pi%C3%A8ces-meubl%C3%A9",
+        "price": 1000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Ville Nouvelle",
+        "city": "Agadir"
+    },
+    "72": {
+        "url": "https://www.mubawab.ma/fr/a/8377744/appartement-en-location-%C3%A0-cit%C3%A9-adrar-2-grandes-pi%C3%A8ces-bien-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "71": {
+        "url": "https://www.mubawab.ma/fr/a/8163210/appartement-en-location-%C3%A0-anza-2-chambres-meubl%C3%A9",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 62,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "73": {
+        "url": "https://www.mubawab.ma/fr/a/8184974/appartement-%C3%A0-louer-par-jour-pour-famille",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "74": {
+        "url": "https://www.mubawab.ma/fr/a/8377637/maison-%C3%A0-louer-%C3%A0-sidi-yousef-3-grandes-pi%C3%A8ces-porte-blind%C3%A9e-salon-marocain",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 1,
+        "district": "Riad Salam",
+        "city": "Agadir"
+    },
+    "75": {
+        "url": "https://www.mubawab.ma/fr/a/8377205/appartement-a-louer-a-agadir",
+        "price": 4000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Ihchach",
+        "city": "Agadir"
+    },
+    "77": {
+        "url": "https://www.mubawab.ma/fr/a/8376755/appartement-%C3%A0-louer-%C3%A0-hay-salam-surface-de-63-m%C2%B2-bien-meubl%C3%A9",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 63,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "78": {
+        "url": "https://www.mubawab.ma/fr/a/8376456/louez-cet-appartement-%C3%A0-cit%C3%A9-adrar-1-pi%C3%A8ce-bien-meubl%C3%A9",
+        "price": 250.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "79": {
+        "url": "https://www.mubawab.ma/fr/a/8376135/location-d-un-magnifique-appartement-%C3%A0-tilila-surface-60-m%C2%B2-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "80": {
+        "url": "https://www.mubawab.ma/fr/a/8354123/appartement-vide-bien-entretenu-pour-location-longue-dur%C3%A9e",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 120,
+        "district": "Riad Salam",
+        "city": "Agadir"
+    },
+    "81": {
+        "url": "https://www.mubawab.ma/fr/a/8183365/appartement-%C3%A0-louer-a-agadir",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "82": {
+        "url": "https://www.mubawab.ma/fr/a/8125702/superbe-appartement-2-chambres-avec-piscine",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 110,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "87": {
+        "url": "https://www.mubawab.ma/fr/a/8362689/appartement-meubl%C3%A9-%C3%A0-louer-par-jour-confort",
+        "price": 1000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "84": {
+        "url": "https://www.mubawab.ma/fr/a/8375753/villa-meuble-neuf-en-location-agadir",
+        "price": 12000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 3,
+        "house_size": 200,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "85": {
+        "url": "https://www.mubawab.ma/fr/a/8374414/bel-appartement-en-location-%C3%A0-charaf-2-chambres-meubl%C3%A9",
+        "price": 9000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Charaf",
+        "city": "Agadir"
+    },
+    "89": {
+        "url": "https://www.mubawab.ma/fr/a/8374947/appartement-de-lux-meuble-longue-duree",
+        "price": 12000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 3,
+        "house_size": 150,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "86": {
+        "url": "https://www.mubawab.ma/fr/a/8375437/location-appartemet-avec-une-vue-panoramique",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 140,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "88": {
+        "url": "https://www.mubawab.ma/fr/a/8375146/appartement-%C3%A0-louer",
+        "price": 400.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "91": {
+        "url": "https://www.mubawab.ma/fr/a/8210073/beau-appart-bien-meubl%C3%A8-%C3%A0-cite-adrar",
+        "price": 7500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 67,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "90": {
+        "url": "https://www.mubawab.ma/fr/a/8375014/appartement-%C3%A0-louer-%C3%A0-hay-mohammadi",
+        "price": 500.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 50,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "93": {
+        "url": "https://www.mubawab.ma/fr/a/8369928/magnifique-villa-%C3%A0-louer-aghroud-bensergaou",
+        "price": 29000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 3,
+        "house_size": 450,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "92": {
+        "url": "https://www.mubawab.ma/fr/a/8374255/bel-appartement-%C3%A0-louer-bien-situ%C3%A9-haut-founty",
+        "price": 11000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 155,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "94": {
+        "url": "https://www.mubawab.ma/fr/a/8373847/appartement-bien-equip%C3%A9-meuble-a-louer",
+        "price": 3700.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Anahda",
+        "city": "Agadir"
+    },
+    "96": {
+        "url": "https://www.mubawab.ma/fr/a/8367919/appartement-3-chambres-vide-%C3%A0-louer-hay-mohammadi",
+        "price": 6500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 95,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "95": {
+        "url": "https://www.mubawab.ma/fr/a/8373640/appartement-meubl%C3%A9-de-standing-avec-terrasse",
+        "price": 10000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 145,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "97": {
+        "url": "https://www.mubawab.ma/fr/a/8373222/maison-%C3%A0-louer-bien-meubl%C3%A9-lirraq-bouargane",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Zone Industrielle Agadir",
+        "city": "Agadir"
+    },
+    "98": {
+        "url": "https://www.mubawab.ma/fr/a/8372731/superbe-appartement-%C3%A0-louer-%C3%A0-founti-3-belles-chambres-bien-meubl%C3%A9",
+        "price": 1500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 112,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "100": {
+        "url": "https://www.mubawab.ma/fr/a/8372473/1er-%C3%A9tage-d-une-petite-villa-a-charaf-vide-alouer",
+        "price": 3500.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 120,
+        "district": "Charaf",
+        "city": "Agadir"
+    },
+    "101": {
+        "url": "https://www.mubawab.ma/fr/a/8372445/louez-cet-appartement-%C3%A0-extension-dakhla-surface-totale-175-m%C2%B2",
+        "price": 6000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 2,
+        "house_size": 175,
+        "district": "Extension Dakhla",
+        "city": "Agadir"
+    },
+    "103": {
+        "url": "https://www.mubawab.ma/fr/a/8372234/appartement-meubl%C3%A9-%C3%A0-louer",
+        "price": 250.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 54,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "105": {
+        "url": "https://www.mubawab.ma/fr/a/8369975/bel-appartement-en-location-%C3%A0-cit%C3%A9-adrar-surface-de-60-m%C2%B2-avec-ascenseur",
+        "price": 3000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "104": {
+        "url": "https://www.mubawab.ma/fr/a/8086670/villa-vide-%C3%A0-louer-%C3%A0-illigh-agadir-%E2%80%93-1000-m%C2%B2",
+        "price": 35000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 4,
+        "house_size": 960,
+        "district": "Illigh",
+        "city": "Agadir"
+    },
+    "109": {
+        "url": "https://www.mubawab.ma/fr/a/8340467/belle-villa-meubl%C3%A9-moderne-%C3%A0-charaf",
+        "price": 12000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 140,
+        "district": "Charaf",
+        "city": "Agadir"
+    },
+    "110": {
+        "url": "https://www.mubawab.ma/fr/a/8358787/vivez-dans-un-cocon-de-douceur-soleil-et-bien-%C3%AAtre",
+        "price": 8000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "113": {
+        "url": "https://www.mubawab.ma/fr/a/8365292/superbe-appartement-vide-pour-location-longue-dur%C3%A9e",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 120,
+        "district": "Riad Salam",
+        "city": "Agadir"
+    },
+    "112": {
+        "url": "https://www.mubawab.ma/fr/a/8329912/appartement-en-location-%C3%A0-hay-mohammadi-2-chambres-meubl%C3%A9",
+        "price": 4800.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "111": {
+        "url": "https://www.mubawab.ma/fr/a/8370910/propri%C3%A9t%C3%A9-%C3%A0-louer-%C3%A0-hay-mohammadi-surface-de-75-m%C2%B2-bien-meubl%C3%A9",
+        "price": 350.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 75,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "114": {
+        "url": "https://www.mubawab.ma/fr/a/8369588/%C3%A0-louer-%E2%80%93-spacieux-appartement-vide-de-138-m%C2%B2",
+        "price": 6500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 138,
+        "district": "Charaf",
+        "city": "Agadir"
+    },
+    "116": {
+        "url": "https://www.mubawab.ma/fr/a/8368996/bel-appartement-%C3%A0-louer-%C3%A0-al-wifaq-3-chambres-excellentes-meubl%C3%A9",
+        "price": 500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Al Wifaq",
+        "city": "Agadir"
+    },
+    "117": {
+        "url": "https://www.mubawab.ma/fr/a/8368969/appartement-%C3%A0-louer-%C3%A0-hay-salam-dimension-80-m%C2%B2-bien-meubl%C3%A9",
+        "price": 600.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "118": {
+        "url": "https://www.mubawab.ma/fr/a/8368809/1er-%C3%A9tage-mini-villa-a-charaf-aloer",
+        "price": 4000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Charaf",
+        "city": "Agadir"
+    },
+    "115": {
+        "url": "https://www.mubawab.ma/fr/a/8369475/appartement-%C3%A0-louer-dans-le-quartier-de-la-paix-surface-totale-de-60-m%C2%B2-r%C3%A9sidence-surveill%C3%A9e-24-24-",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "119": {
+        "url": "https://www.mubawab.ma/fr/a/8368651/trouvez-un-appartement-%C3%A0-louer-%C3%A0-hay-salam-2-grandes-chambres-enti%C3%A8rement-meubl%C3%A9",
+        "price": 600.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "120": {
+        "url": "https://www.mubawab.ma/fr/a/8367957/appartement-meuble-%C3%A0-louer-%C3%A0-tlila",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 75,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "121": {
+        "url": "https://www.mubawab.ma/fr/a/8367466/appartement-pour-location-journali%C3%A8re",
+        "price": 400.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 42,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "126": {
+        "url": "https://www.mubawab.ma/fr/a/8366844/tr%C3%A8s-bel-appartement-en-location-%C3%A0-hay-houda-2-grandes-pi%C3%A8ces-concierge-et-piscine",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 88,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "122": {
+        "url": "https://www.mubawab.ma/fr/a/8367449/bel-appartement-%C3%A0-louer-%C3%A0-hay-salam-1-chambre-dressing",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 5,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "123": {
+        "url": "https://www.mubawab.ma/fr/a/8307977/magnifique-duplex-%C3%A0-louer-avenue-des-fars",
+        "price": 8000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 110,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "124": {
+        "url": "https://www.mubawab.ma/fr/a/8367157/quartier-al-mohammedi-agadir-8080",
+        "price": 7500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 88,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "125": {
+        "url": "https://www.mubawab.ma/fr/a/8366911/tr%C3%A8s-bel-appartement-en-location-%C3%A0-hay-mohammadi-r%C3%A9sidence-islane-bien-meubl%C3%A9",
+        "price": 7000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 130,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "129": {
+        "url": "https://www.mubawab.ma/fr/a/8195908/appartement-%C3%A0-louer",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "127": {
+        "url": "https://www.mubawab.ma/fr/a/8366498/vos-prochaines-vacances-vous-attendent-%C3%A0-ouirgane",
+        "price": 655.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 55,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "128": {
+        "url": "https://www.mubawab.ma/fr/a/8079803/bel-appartement-vide-%C3%A0-louer-180m2-en-centre-ville",
+        "price": 10000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 180,
+        "district": "Ville Nouvelle",
+        "city": "Agadir"
+    },
+    "131": {
+        "url": "https://www.mubawab.ma/fr/a/8343602/appartement-lumineux-%C3%A0-louer-%C3%A0-long-terme",
+        "price": 4500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Amicales",
+        "city": "Agadir"
+    },
+    "130": {
+        "url": "https://www.mubawab.ma/fr/a/8087237/villa-180m2-a-louer-%C3%A0-tadart-pour-longue-dur%C3%A9e",
+        "price": 11000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 180,
+        "district": "Taddart",
+        "city": "Agadir"
+    },
+    "132": {
+        "url": "https://www.mubawab.ma/fr/a/8365784/appartement-semi-meubl%C3%A9-%C3%A0-dakhla-agadir",
+        "price": 4500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Hay Dakhla",
+        "city": "Agadir"
+    },
+    "135": {
+        "url": "https://www.mubawab.ma/fr/a/8364909/appartement-en-location-%C3%A0-cit%C3%A9-adrar-surface-totale-65-m%C2%B2-meubl%C3%A9",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 65,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "134": {
+        "url": "https://www.mubawab.ma/fr/a/8244125/bel-appartement-meubl%C3%A9-%C3%A0-louer-%C3%A0-haut-founty",
+        "price": 8500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 140,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "133": {
+        "url": "https://www.mubawab.ma/fr/a/8365673/excellente-villa-%C3%A0-louer-%C3%A0-anza-superficie-100-m%C2%B2-meubl%C3%A9e",
+        "price": 2000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "136": {
+        "url": "https://www.mubawab.ma/fr/a/8364784/bel-appartement-en-location-%C3%A0-hay-mohammadi-4-grandes-pi%C3%A8ces-avec-ascenseur",
+        "price": 9500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 160,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "137": {
+        "url": "https://www.mubawab.ma/fr/a/8359730/appartement-%C3%A0-long-terme-agadir-founty",
+        "price": 8500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "138": {
+        "url": "https://www.mubawab.ma/fr/a/8363669/bel-appartement-%C3%A0-louer-dans-la-zone-touristique-2-chambres-meubl%C3%A9",
+        "price": 550.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 56,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "139": {
+        "url": "https://www.mubawab.ma/fr/a/8256024/appartement-%C3%A0-louer-talborjt-avec-vue-mer-d%C3%A9gag%C3%A9e",
+        "price": 6500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 140,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "142": {
+        "url": "https://www.mubawab.ma/fr/a/8362412/appartement-a-louer-pour-une-longue-dur%C3%A9e",
+        "price": 3700.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Anahda",
+        "city": "Agadir"
+    },
+    "144": {
+        "url": "https://www.mubawab.ma/fr/a/8241656/au-coeur-d%C3%A1gadir-hassan-ii-appartement-r%C3%A9nov%C3%A9-et-meubl%C3%A9",
+        "price": 13500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 120,
+        "district": "Ville Nouvelle",
+        "city": "Agadir"
+    },
+    "143": {
+        "url": "https://www.mubawab.ma/fr/a/8325683/jolie-appart-proche-de-toute-commodit%C3%A9s",
+        "price": 450.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 74,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "145": {
+        "url": "https://www.mubawab.ma/fr/a/8361131/magnifique-villa-neuve-avec-piscine-et-jardin",
+        "price": 22000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 3,
+        "house_size": 150,
+        "district": "Illigh",
+        "city": "Agadir"
+    },
+    "146": {
+        "url": "https://www.mubawab.ma/fr/a/8360898/location-d-un-appartement-dans-le-quartier-de-la-paix-2-chambres-meubl%C3%A9",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "147": {
+        "url": "https://www.mubawab.ma/fr/a/8360185/appartement-%C3%A0-louer-dans-la-zone-touristique-2-belles-chambres-meubl%C3%A9",
+        "price": 1000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 70,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "148": {
+        "url": "https://www.mubawab.ma/fr/a/8360114/appartement-%C3%A0-louer-%C3%A0-hay-mohammadi-superficie-60-m%C2%B2-meubl%C3%A9",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "151": {
+        "url": "https://www.mubawab.ma/fr/a/8159718/superbe-appartement-meubl%C3%A9-au-rez-de-chauss%C3%A9e",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 100,
+        "district": "Extension Dakhla",
+        "city": "Agadir"
+    },
+    "153": {
+        "url": "https://www.mubawab.ma/fr/a/8057325/appartements-%C3%A0-louer-%C3%A0-la-marina-agadir-secteur-touristique-superficie-112-m%C2%B2-espaces-verts-et-ascenseur",
+        "price": 1300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 112,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "152": {
+        "url": "https://www.mubawab.ma/fr/a/8359346/appartement-%C3%A0-louer",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Hay Dakhla",
+        "city": "Agadir"
+    },
+    "154": {
+        "url": "https://www.mubawab.ma/fr/a/8358319/bel-appartement-%C3%A0-louer-%C3%A0-agroud-bensarkou-superficie-totale-de-65m%C2%B2-environnement-calme",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "155": {
+        "url": "https://www.mubawab.ma/fr/a/8358290/appartement-%C3%A0-louer-%C3%A0-secteur-touristique-superficie-70-m%C2%B2-meubl%C3%A9",
+        "price": 1200.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "156": {
+        "url": "https://www.mubawab.ma/fr/a/8336100/duplex-moderne-%C3%A0-louer-avec-balcon-a-av-des-fars",
+        "price": 10000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Charaf",
+        "city": "Agadir"
+    },
+    "157": {
+        "url": "https://www.mubawab.ma/fr/a/8342235/appartement-meubl%C3%A9-2-chambres-%C3%A0-louer-%C3%A0-dakhla",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Hay Dakhla",
+        "city": "Agadir"
+    },
+    "158": {
+        "url": "https://www.mubawab.ma/fr/a/8358287/appartement-%C3%A0-louer-dans-le-quartier-al-masira-4-chambres-meubl%C3%A9",
+        "price": 900.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 70,
+        "district": "Hay Massira",
+        "city": "Agadir"
+    },
+    "159": {
+        "url": "https://www.mubawab.ma/fr/a/8320968/appartement-meubl%C3%A9-%C3%A0-hay-mohammadi-agadir",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 78,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "161": {
+        "url": "https://www.mubawab.ma/fr/a/8304861/appartement-%C3%A0-hay-salam-agadir",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 92,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "162": {
+        "url": "https://www.mubawab.ma/fr/a/8264493/appartement-spacieux-avec-terrasse-priv%C3%A9e",
+        "price": 13500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 120,
+        "district": "Ville Nouvelle",
+        "city": "Agadir"
+    },
+    "160": {
+        "url": "https://www.mubawab.ma/fr/a/8329069/appartement-avec-vue-mer-%C3%A0-agadir",
+        "price": 7500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 126,
+        "district": "Ville Nouvelle",
+        "city": "Agadir"
+    },
+    "163": {
+        "url": "https://www.mubawab.ma/fr/a/8331624/appartement-fonctionnel-sur-l%E2%80%99avenue-moukawama",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 92,
+        "district": "Hay Hassani",
+        "city": "Agadir"
+    },
+    "165": {
+        "url": "https://www.mubawab.ma/fr/a/8129970/louez-cet-appartement-%C3%A0-anza-2-chambres-agr%C3%A9ables-bien-meubl%C3%A9",
+        "price": 800.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 76,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "164": {
+        "url": "https://www.mubawab.ma/fr/a/8349355/appartement-confortable-%C3%A0-el-houda-agadir",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 73,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "166": {
+        "url": "https://www.mubawab.ma/fr/a/8356761/appartements-%C3%A0-louer-quotidiennement-1-chambre-salon-cuisine-et-salle-de-bain-au-premier-%C3%A9tage",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 48,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "171": {
+        "url": "https://www.mubawab.ma/fr/a/8356290/apparemment-%C3%A0-louer-par-jour-%C3%A0-salam",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 63,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "169": {
+        "url": "https://www.mubawab.ma/fr/a/8356648/appartement-meubl%C3%A9-haut-standing-%C3%A0-haut-founty",
+        "price": 700.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "170": {
+        "url": "https://www.mubawab.ma/fr/a/8265671/appartement-haut-standing-moderne-bien-ensoleill%C3%A9-en-plein-centre-ville-agadir",
+        "price": 13500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 130,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "173": {
+        "url": "https://www.mubawab.ma/fr/a/8356035/superbe-appartement-%C3%A0-louer-%C3%A0-agadir",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "172": {
+        "url": "https://www.mubawab.ma/fr/a/8356085/appartement-%C3%A0-louer-dans-le-quartier-salam-%C3%A0-agadir-1-bonne-chambre-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 2,
+        "house_size": 60,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "174": {
+        "url": "https://www.mubawab.ma/fr/a/8354985/belle-appartement-au-jardin-d-agadir-elketani",
+        "price": 8000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 95,
+        "district": "Riad Salam",
+        "city": "Agadir"
+    },
+    "175": {
+        "url": "https://www.mubawab.ma/fr/a/8324278/appartement-meubl%C3%A9-en-location-hay-mohammadi",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 56,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "178": {
+        "url": "https://www.mubawab.ma/fr/a/8353623/appartement-%C3%A0-louer-dans-le-quartier-de-la-paix-superficie-60-m%C2%B2-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "179": {
+        "url": "https://www.mubawab.ma/fr/a/8353021/appartement-magnifique-%C3%A0-louer-dans-le-quartier-mohammedi-2-chambres-excellentes-meubl%C3%A9",
+        "price": 600.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 60,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "181": {
+        "url": "https://www.mubawab.ma/fr/a/8352211/quartier-sla-agadir",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "180": {
+        "url": "https://www.mubawab.ma/fr/a/8352295/location-d-un-appartement-dans-le-quartier-de-la-paix-3-pi%C3%A8ces-meubl%C3%A9-pour-les-familles",
+        "price": 300.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 62,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "182": {
+        "url": "https://www.mubawab.ma/fr/a/8272315/meubl%C3%A9-neuf-2ch-vue-mer-terrasse-agadir-haut-anza",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 55,
+        "district": "Haut Anza",
+        "city": "Agadir"
+    },
+    "184": {
+        "url": "https://www.mubawab.ma/fr/a/8218771/appartement-de-luxe-en-face-de-la-plage-d-anza",
+        "price": 5350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 60,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "183": {
+        "url": "https://www.mubawab.ma/fr/a/8351711/belle-maison-en-location-%C3%A0-hay-salam-3-chambres-agr%C3%A9ables-bien-meubl%C3%A9",
+        "price": 350.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "185": {
+        "url": "https://www.mubawab.ma/fr/a/8345383/rez-de-jardin-%C3%A0-louer-%E2%80%93-hay-mohamadi-agadir",
+        "price": 9000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 150,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "186": {
+        "url": "https://www.mubawab.ma/fr/a/8351093/appartement-%C3%A0-louer-longue-dur%C3%A9e-hay-salam",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "188": {
+        "url": "https://www.mubawab.ma/fr/a/8350506/superbe-appartement-%C3%A0-louer-%C3%A0-hay-salam-2-pi%C3%A8ces-confortables-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "187": {
+        "url": "https://www.mubawab.ma/fr/a/8349777/bel-appartement-%C3%A0-louer-dans-le-quartier-de-la-paix-2-grandes-pi%C3%A8ces-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "189": {
+        "url": "https://www.mubawab.ma/fr/a/8349652/appartement-en-location-%C3%A0-hay-houda-superficie-75-m%C2%B2-bien-meubl%C3%A9",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 75,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "190": {
+        "url": "https://www.mubawab.ma/fr/a/8349403/apparemment-%C3%A0-tadamoun",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 54,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "191": {
+        "url": "https://www.mubawab.ma/fr/a/8271301/l-ecrin-d-illigh-villa-de-ma%C3%AEtre",
+        "price": 9500000.0,
+        "number_of_bedrooms": 5,
+        "number_of_bathrooms": 5,
+        "house_size": 653,
+        "district": "Illigh",
+        "city": "Agadir"
+    },
+    "192": {
+        "url": "https://www.mubawab.ma/fr/a/8349063/appartement-meubl%C3%A9-%C3%A0-louer-%E2%80%93-location-mensuelle",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 64,
+        "district": "Zone Industrielle Agadir",
+        "city": "Agadir"
+    },
+    "193": {
+        "url": "https://www.mubawab.ma/fr/a/8346449/bel-appartement-%C3%A0-louer-%C3%A0-miftah-sahil",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "194": {
+        "url": "https://www.mubawab.ma/fr/a/8195445/villa-de-luxe-%C3%A0-louer-%C3%A0-hay-najah-1-pi%C3%A8ce-bien-meubl%C3%A9",
+        "price": 900.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 250,
+        "district": "Hay Najah",
+        "city": "Agadir"
+    },
+    "195": {
+        "url": "https://www.mubawab.ma/fr/a/8257264/appartement-en-location-%C3%A0-hay-mohammadi-3-pi%C3%A8ces-meubl%C3%A9",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 68,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "197": {
+        "url": "https://www.mubawab.ma/fr/a/8347514/tr%C3%A8s-bel-appartement-en-location-%C3%A0-hay-al-farah-2-grandes-pi%C3%A8ces-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "196": {
+        "url": "https://www.mubawab.ma/fr/a/8347515/bel-appartement-en-location-%C3%A0-hay-salam-superficie-60-m%C2%B2-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "198": {
+        "url": "https://www.mubawab.ma/fr/a/8348027/location-longue-dur%C3%A9e-appartement-familial-%C3%A0-anza",
+        "price": 9500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 74,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "199": {
+        "url": "https://www.mubawab.ma/fr/a/8347287/appartement-%C3%A0-louer-%C3%A0-salam-surface-de-80m%C2%B2-meubl%C3%A9",
+        "price": 400.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "202": {
+        "url": "https://www.mubawab.ma/fr/a/8345936/appartement-meuble-hay-adrar-location-mensuelle",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "200": {
+        "url": "https://www.mubawab.ma/fr/a/8342172/appartement-%C3%A0-louer-%C3%A0-anza-3-min-la-plage",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "201": {
+        "url": "https://www.mubawab.ma/fr/a/8346701/jolie-duplex-meubl%C3%A9-%C3%A0-louer-%C3%A0-agadir",
+        "price": 10000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 160,
+        "district": "Taddart",
+        "city": "Agadir"
+    },
+    "203": {
+        "url": "https://www.mubawab.ma/fr/a/8344506/appartement-%C3%A9l%C3%A9gant-%C3%A0-louer-dans-la-zone-touristique-d-agadir",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "205": {
+        "url": "https://www.mubawab.ma/fr/a/8224366/louez-cet-appartement-%C3%A0-hay-houda-1-pi%C3%A8ce-bien-meubl%C3%A9",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "206": {
+        "url": "https://www.mubawab.ma/fr/a/8343712/superbe-appartement-neuf-meubl%C3%A9-%C3%A0-louer",
+        "price": 15000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 110,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "204": {
+        "url": "https://www.mubawab.ma/fr/a/8343844/appartement-haut-de-gamme-%C3%A0-louer-%C3%A0-agadir-bay-pr%C3%A8s-de-la-mer",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "207": {
+        "url": "https://www.mubawab.ma/fr/a/8343139/appartement-en-bon-%C3%A9tat-a-louer",
+        "price": 3600.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 54,
+        "district": "Amicales",
+        "city": "Agadir"
+    },
+    "208": {
+        "url": "https://www.mubawab.ma/fr/a/8342745/appartement-meubl%C3%A9-%C3%A0-louer-%C3%A0-haut-fonti-avec-ascenseur-et-stationnement",
+        "price": 7300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 85,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "209": {
+        "url": "https://www.mubawab.ma/fr/a/8342691/joli-appartement-neuf-meubl%C3%A9-jamais-habit%C3%A9-agadir",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 58,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "210": {
+        "url": "https://www.mubawab.ma/fr/a/8341817/appartement-en-location-%C3%A0-hay-mohammadi-surface-de-60-m%C2%B2-meubl%C3%A9",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "211": {
+        "url": "https://www.mubawab.ma/fr/a/8340280/charmant-large-appartement-au-c%C5%93ur-d-agadir",
+        "price": 13500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 119,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "212": {
+        "url": "https://www.mubawab.ma/fr/a/8340049/tr%C3%A8s-bel-appartement-en-location-%C3%A0-founti-1-belle-chambre-bien-meubl%C3%A9",
+        "price": 500.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 56,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "215": {
+        "url": "https://www.mubawab.ma/fr/a/8339769/appartement-%C3%A0-louer-%C3%A0-hay-massira-1-pi%C3%A8ce-avec-ascenseur-et-terrasse",
+        "price": 6000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 109,
+        "district": "Hay Massira",
+        "city": "Agadir"
+    },
+    "214": {
+        "url": "https://www.mubawab.ma/fr/a/8339887/appartement-en-location-%C3%A0-tilila-3-pi%C3%A8ces-confortables-antenne-parabolique-r%C3%A9sidence-s%C3%A9curis%C3%A9e",
+        "price": 4300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 83,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "213": {
+        "url": "https://www.mubawab.ma/fr/a/8339960/belle-appartement-neuf-a-louer-long-dur%C3%A9e",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 85,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "217": {
+        "url": "https://www.mubawab.ma/fr/a/8338908/location-d-appartement-%D8%B4%D9%82%D8%A9-%D9%84%D9%84%D9%83%D8%B1%D8%A7%D8%A1",
+        "price": 3300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 75,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "216": {
+        "url": "https://www.mubawab.ma/fr/a/8339324/%C3%A0-louer-%E2%80%93-grand-appartement-3-chambres-proche-mer-%C3%A0-agadir",
+        "price": 18000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 3,
+        "house_size": 180,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "219": {
+        "url": "https://www.mubawab.ma/fr/a/8337063/apparemment-a-location-hay-mohmmadi-agadir",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 64,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "218": {
+        "url": "https://www.mubawab.ma/fr/a/8337865/appartement-110m%C2%B2-sur-boulevard-hay-massira",
+        "price": 8000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 110,
+        "district": "Hay Massira",
+        "city": "Agadir"
+    },
+    "221": {
+        "url": "https://www.mubawab.ma/fr/a/8336195/superbe-appartement-%C3%A0-louer-%C3%A0-anza-3-pi%C3%A8ces-confortables-syst%C3%A8me-de-parabole-et-salon-marocain",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 90,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "222": {
+        "url": "https://www.mubawab.ma/fr/a/8336177/tr%C3%A8s-bel-appartement-en-location-%C3%A0-hay-salam-2-chambres-agr%C3%A9ables-bien-meubl%C3%A9",
+        "price": 4200.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "223": {
+        "url": "https://www.mubawab.ma/fr/a/8335919/appartement-en-location-%C3%A0-hay-houda-3-chambres-agr%C3%A9ables-avec-ascenseur",
+        "price": 5500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 81,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "225": {
+        "url": "https://www.mubawab.ma/fr/a/8264815/appartement-%C3%A0-louer-%C3%A0-hay-salam",
+        "price": 5300.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 75,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "224": {
+        "url": "https://www.mubawab.ma/fr/a/8335731/superbe-appartement-%C3%A0-louer-%C3%A0-cit%C3%A9-adrar-1-pi%C3%A8ce-meubl%C3%A9",
+        "price": 250.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "226": {
+        "url": "https://www.mubawab.ma/fr/a/8238369/apptement-avendr-%C3%A0-hay-mouhammadi",
+        "price": 1300000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 105,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "227": {
+        "url": "https://www.mubawab.ma/fr/a/8335646/appartement-en-location-%C3%A0-founti-surface-totale-125-m%C2%B2-meubl%C3%A9",
+        "price": 12000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 125,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "228": {
+        "url": "https://www.mubawab.ma/fr/a/8288469/standing-appartement-vide-%C3%A0-louer",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 75,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "229": {
+        "url": "https://www.mubawab.ma/fr/a/8229216/appartement-%C3%A0-louer-au-coeur-d-agadir-hassan-2",
+        "price": 9000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 140,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "230": {
+        "url": "https://www.mubawab.ma/fr/a/8333968/appartement-meubl%C3%A9-longue-dur%C3%A9e",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 62,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "231": {
+        "url": "https://www.mubawab.ma/fr/a/8333651/r%C3%A9sidence-quartier-najah",
+        "price": 4700.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 100,
+        "district": "Hay Najah",
+        "city": "Agadir"
+    },
+    "232": {
+        "url": "https://www.mubawab.ma/fr/a/8333189/location-d-un-appartement-%C3%A0-hay-houda-1-pi%C3%A8ce-parking-et-ascenseur",
+        "price": 6000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 82,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "234": {
+        "url": "https://www.mubawab.ma/fr/a/8330984/studio-meubl%C3%A9-%C3%A0-louer-%C3%A0-agadir",
+        "price": 3500.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 43,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "233": {
+        "url": "https://www.mubawab.ma/fr/a/8261538/appartement-%C3%A0-louer-60-m%C2%B2-2-chambres-talborjt-agadir",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "235": {
+        "url": "https://www.mubawab.ma/fr/a/8287600/bel-appartement-en-location-%C3%A0-talborjt-2-pi%C3%A8ces-confortables-meubl%C3%A9-",
+        "price": 300.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 100,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "236": {
+        "url": "https://www.mubawab.ma/fr/a/8287602/location-d-un-appartement-%C3%A0-hay-mohammadi-3-chambres-agr%C3%A9ables-meubl%C3%A9-",
+        "price": 250.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 100,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "239": {
+        "url": "https://www.mubawab.ma/fr/a/8188759/louez-votre-r%C3%A9sidence-%C3%A0-founti-1-pi%C3%A8ce-bien-meubl%C3%A9",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 110,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "238": {
+        "url": "https://www.mubawab.ma/fr/a/8188784/location-d-un-appartement-%C3%A0-ville-nouvelle-surface-de-100-m%C2%B2-meubl%C3%A9",
+        "price": 450.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Ville Nouvelle",
+        "city": "Agadir"
+    },
+    "240": {
+        "url": "https://www.mubawab.ma/fr/a/8329316/bel-appartement-%C3%A0-louer-%C3%A0-hay-dakhla-agadir",
+        "price": 3500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Dakhla",
+        "city": "Agadir"
+    },
+    "242": {
+        "url": "https://www.mubawab.ma/fr/a/8279961/bel-appartement-en-location-%C3%A0-abattoirs-3-chambres-agr%C3%A9ables-bien-meubl%C3%A9",
+        "price": 450.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Abattoirs",
+        "city": "Agadir"
+    },
+    "241": {
+        "url": "https://www.mubawab.ma/fr/a/8285220/appartement-en-location-%C3%A0-founti-2-pi%C3%A8ces-meubl%C3%A9-",
+        "price": 300.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "244": {
+        "url": "https://www.mubawab.ma/fr/a/8284660/appartement-%C3%A0-louer-%C3%A0-port-2-grandes-pi%C3%A8ces-bien-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Port",
+        "city": "Agadir"
+    },
+    "243": {
+        "url": "https://www.mubawab.ma/fr/a/8324455/location-d-un-appartement-magnifique-%C3%A0-un-prix-raisonnable-et-au-meilleur-emplacement-%C3%A0-founty",
+        "price": 500.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "245": {
+        "url": "https://www.mubawab.ma/fr/a/8279680/superbe-appartement-%C3%A0-louer-%C3%A0-founti-superficie-100-m%C2%B2-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "247": {
+        "url": "https://www.mubawab.ma/fr/a/8323014/location-d-un-appartement-%C3%A0-riad-salam-1-pi%C3%A8ce-meubl%C3%A9",
+        "price": 6000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 48,
+        "district": "Riad Salam",
+        "city": "Agadir"
+    },
+    "246": {
+        "url": "https://www.mubawab.ma/fr/a/8285916/appartement-en-location-%C3%A0-founti-2-pi%C3%A8ces-confortables-meubl%C3%A9-",
+        "price": 400.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "248": {
+        "url": "https://www.mubawab.ma/fr/a/8318726/appartement-propre-et-enti%C3%A8rement-%C3%A9quip%C3%A9-pour-un-s%C3%A9jour-confortable-%C3%A0-agadir",
+        "price": 499.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 100,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "249": {
+        "url": "https://www.mubawab.ma/fr/a/8284652/appartement-%C3%A0-louer-%C3%A0-secteur-touristique-3-chambres-agr%C3%A9ables-bien-meubl%C3%A9-",
+        "price": 300.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "250": {
+        "url": "https://www.mubawab.ma/fr/a/8221223/%C3%A0-louer-hivernage-appartement-134-m2",
+        "price": 15000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 3,
+        "house_size": 134,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "252": {
+        "url": "https://www.mubawab.ma/fr/a/8319230/appartement-bien-meuble-aain-skhouna-agadir",
+        "price": 2600.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 75,
+        "district": "Agadir Oufella",
+        "city": "Agadir"
+    },
+    "251": {
+        "url": "https://www.mubawab.ma/fr/a/8140963/belle-villa-meubl%C3%A9e-%C3%A0-louer-de-350m2-a-founty",
+        "price": 25000.0,
+        "number_of_bedrooms": 5,
+        "number_of_bathrooms": 1,
+        "house_size": 350,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "253": {
+        "url": "https://www.mubawab.ma/fr/a/8287483/superbe-appartement-%C3%A0-louer-%C3%A0-talborjt-2-pi%C3%A8ces-confortables-bien-meubl%C3%A9-",
+        "price": 450.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "254": {
+        "url": "https://www.mubawab.ma/fr/a/8318031/appartement-propre-%C3%A0-louer-meubl%C3%A9-%C3%A0-hay-salam",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 64,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "255": {
+        "url": "https://www.mubawab.ma/fr/a/8316332/belle-appartement-avenue-almoukawama",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Hay Najah",
+        "city": "Agadir"
+    },
+    "257": {
+        "url": "https://www.mubawab.ma/fr/a/8317467/appartement-luxe-%C3%A0-louer-agadir-proche-agadir-bay",
+        "price": 8500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "256": {
+        "url": "https://www.mubawab.ma/fr/a/8317773/appartement-%C3%A0-louer-haut-founty-agadir",
+        "price": 16500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 128,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "258": {
+        "url": "https://www.mubawab.ma/fr/a/8317042/appartement-meubl%C3%A9-%C3%A0-louer-piscine-souk-el-had",
+        "price": 9500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 86,
+        "district": "Boutchakat",
+        "city": "Agadir"
+    },
+    "259": {
+        "url": "https://www.mubawab.ma/fr/a/8287075/tr%C3%A8s-bel-appartement-en-location-%C3%A0-founti-superficie-95-m%C2%B2-meubl%C3%A9-",
+        "price": 480.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 95,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "261": {
+        "url": "https://www.mubawab.ma/fr/a/7521565/a-saisir-villa-%C3%A0-louer-vide-avec-jardin-et-garage-%C3%A0-la-cit%C3%A9-suisse-400m2",
+        "price": 12000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 400,
+        "district": "Siusse",
+        "city": "Agadir"
+    },
+    "262": {
+        "url": "https://www.mubawab.ma/fr/a/8314248/appartement-vide-%C3%A0-louer-a-agadir-bay",
+        "price": 9000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 92,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "260": {
+        "url": "https://www.mubawab.ma/fr/a/8287078/tr%C3%A8s-bel-appartement-en-location-%C3%A0-talborjt-2-chambres-agr%C3%A9ables-bien-meubl%C3%A9-",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 85,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "263": {
+        "url": "https://www.mubawab.ma/fr/a/8313654/location-hivernale",
+        "price": 1800.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 170,
+        "district": "Hay Massira",
+        "city": "Agadir"
+    },
+    "264": {
+        "url": "https://www.mubawab.ma/fr/a/8313611/bel-appartement-en-location-%C3%A0-tilila-surface-totale-62-m%C2%B2-salon-traditionnel-antenne-parabolique-g%C3%A9n%C3%A9rale",
+        "price": 4500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 62,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "265": {
+        "url": "https://www.mubawab.ma/fr/a/8313428/appartement-a-louer-long-dur%C3%A9e-vue-d%C3%A9gag%C3%A9e",
+        "price": 8000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "266": {
+        "url": "https://www.mubawab.ma/fr/a/8313291/appartement-%C3%A0-louer-%C3%A0-agadir-bay",
+        "price": 12000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "267": {
+        "url": "https://www.mubawab.ma/fr/a/8310982/location-d-un-appartement-%C3%A0-haut-anza-4-grandes-pi%C3%A8ces",
+        "price": 400.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 120,
+        "district": "Haut Anza",
+        "city": "Agadir"
+    },
+    "268": {
+        "url": "https://www.mubawab.ma/fr/a/8310917/atlasappart",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "272": {
+        "url": "https://www.mubawab.ma/fr/a/8309070/hay-salam-agadir",
+        "price": 400.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Hay Qods",
+        "city": "Agadir"
+    },
+    "270": {
+        "url": "https://www.mubawab.ma/fr/a/8310298/bel-appartement-meubl%C3%A9-%C3%A0-louer-par-mois",
+        "price": 3500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 56,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "271": {
+        "url": "https://www.mubawab.ma/fr/a/8309738/superbe-appartement-%C3%A0-louer-%C3%A0-zone-industrielle-agadir-superficie-60-m%C2%B2-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Zone Industrielle Agadir",
+        "city": "Agadir"
+    },
+    "273": {
+        "url": "https://www.mubawab.ma/fr/a/8307202/louez-cet-appartement-%C3%A0-avn-des-far-%D8%B4%D8%A7%D8%B1%D8%B9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A-surface-de-90-m%C2%B2-meubl%C3%A9",
+        "price": 9000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Taddart",
+        "city": "Agadir"
+    },
+    "274": {
+        "url": "https://www.mubawab.ma/fr/a/8068208/superbe-appartement-%C3%A0-louer-au-coeur-de-founty",
+        "price": 9000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 97,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "275": {
+        "url": "https://www.mubawab.ma/fr/a/8307271/atlasappart",
+        "price": 700.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 110,
+        "district": "Hay Dakhla",
+        "city": "Agadir"
+    },
+    "280": {
+        "url": "https://www.mubawab.ma/fr/a/8305126/appartement-meubl%C3%A9-%C3%A0-lou%C3%A9-al-wifaq",
+        "price": 5400.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Al Wifaq",
+        "city": "Agadir"
+    },
+    "277": {
+        "url": "https://www.mubawab.ma/fr/a/8099524/appart-a-l-etage-d-une-villa",
+        "price": 6500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 210,
+        "district": "Illigh",
+        "city": "Agadir"
+    },
+    "281": {
+        "url": "https://www.mubawab.ma/fr/a/8304010/logement-propre-situ%C3%A9-dans-un-quartier-calme",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 120,
+        "district": "Amicales",
+        "city": "Agadir"
+    },
+    "278": {
+        "url": "https://www.mubawab.ma/fr/a/8304011/un-cocon-de-s%C3%A9r%C3%A9nit%C3%A9-dans-un-quartier-privil%C3%A9gi%C3%A9",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 120,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "279": {
+        "url": "https://www.mubawab.ma/fr/a/8305251/appartement-pour-vos-vacances-au-coeur-d-agadir",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Al Wifaq",
+        "city": "Agadir"
+    },
+    "282": {
+        "url": "https://www.mubawab.ma/fr/a/8285216/bel-appartement-en-location-%C3%A0-secteur-touristique-3-chambres-agr%C3%A9ables-meubl%C3%A9-",
+        "price": 300.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "283": {
+        "url": "https://www.mubawab.ma/fr/a/8303709/appartement-bien-climatis%C3%A9-dans-un-quartier-calme",
+        "price": 5500.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 58,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "284": {
+        "url": "https://www.mubawab.ma/fr/a/8303586/appartement-meubl%C3%A9-%C3%A0-louer-%E2%80%93-r%C3%A9sidence-islan-120m",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 120,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "285": {
+        "url": "https://www.mubawab.ma/fr/a/8303268/appartement-%C3%A0-louer-%C3%A0-hay-salam-surface-de-58-m%C2%B2-bien-meubl%C3%A9",
+        "price": 450.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 2,
+        "house_size": 58,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "286": {
+        "url": "https://www.mubawab.ma/fr/a/8303249/appartement-meubl%C3%A9-%C3%A0-louer",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 56,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "287": {
+        "url": "https://www.mubawab.ma/fr/a/8302664/f2-r%C3%A9sidence-tr%C3%A8s-calme",
+        "price": 5000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 43,
+        "district": "Hay Najah",
+        "city": "Agadir"
+    },
+    "288": {
+        "url": "https://www.mubawab.ma/fr/a/8301681/appartement-%C3%A0-louer-%C3%A0-agadir-bay",
+        "price": 11000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "289": {
+        "url": "https://www.mubawab.ma/fr/a/8301670/agadir-quartier-de-la-paix",
+        "price": 300.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "293": {
+        "url": "https://www.mubawab.ma/fr/a/8299802/appartement-en-location-%C3%A0-agadir-3-chambres-avec-ascenseur-et-terrasse",
+        "price": 5500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 75,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "295": {
+        "url": "https://www.mubawab.ma/fr/a/8287011/appartement-lumineux-et-confortable-%C3%A0-agadir-bay-pr%C3%A8s-de-la-plage",
+        "price": 300.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "294": {
+        "url": "https://www.mubawab.ma/fr/a/8299684/tr%C3%A8s-bel-appartement-en-location-%C3%A0-anza-superficie-80-m%C2%B2-meubl%C3%A9",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "296": {
+        "url": "https://www.mubawab.ma/fr/a/8285932/superbe-appartement-%C3%A0-louer-%C3%A0-founti-surface-de-100-m%C2%B2-bien-meubl%C3%A9-",
+        "price": 450.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "297": {
+        "url": "https://www.mubawab.ma/fr/a/8298914/appartement-haut-standing-%C3%A0-louer-%C3%A0-agadir-bay",
+        "price": 9500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "298": {
+        "url": "https://www.mubawab.ma/fr/a/8286935/appartement-haut-standing-%C3%A0-100m-de-la-mer",
+        "price": 5900.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 63,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "299": {
+        "url": "https://www.mubawab.ma/fr/a/8268611/appartement-ind%C3%A9pendant-au-rez-de-chauss%C3%A9e",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 98,
+        "district": "Amicales",
+        "city": "Agadir"
+    },
+    "302": {
+        "url": "https://www.mubawab.ma/fr/a/8287574/tr%C3%A8s-bel-appartement-en-location-%C3%A0-founti-2-pi%C3%A8ces-confortables-bien-meubl%C3%A9-",
+        "price": 350.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "300": {
+        "url": "https://www.mubawab.ma/fr/a/7620366/appartement-meubl%C3%A9e",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 95,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "301": {
+        "url": "https://www.mubawab.ma/fr/a/8297809/bel-appart-3-chambres-vue-mer-centre-ville-agadir",
+        "price": 18000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 120,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "303": {
+        "url": "https://www.mubawab.ma/fr/a/8295446/a-louer-charmant-appartement-%C3%A0-hay-mouhammadi",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 56,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "305": {
+        "url": "https://www.mubawab.ma/fr/a/8294250/appartement-meubl%C3%A9-%C3%A0-louer-%E2%80%93-location-longue-dur%C3%A9e",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 90,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "304": {
+        "url": "https://www.mubawab.ma/fr/a/8283664/loue-appartement-dans-r%C3%A9sidence-s%C3%A9curis%C3%A9e",
+        "price": 10000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 140,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "308": {
+        "url": "https://www.mubawab.ma/fr/a/8228582/%C3%A0-louer-appartement-neuf-%C3%A0-founty",
+        "price": 7500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "307": {
+        "url": "https://www.mubawab.ma/fr/a/8220237/appartement-%C3%A0-louer-meubl%C3%A9-%C3%A0-avenue-des-far",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 90,
+        "district": "Taddart",
+        "city": "Agadir"
+    },
+    "310": {
+        "url": "https://www.mubawab.ma/fr/a/8291427/residence-agadir-bay",
+        "price": 12000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 93,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "309": {
+        "url": "https://www.mubawab.ma/fr/a/8292786/studio-location-longue-duree-hay-salam-agadir",
+        "price": 8000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 2,
+        "house_size": 57,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "312": {
+        "url": "https://www.mubawab.ma/fr/a/8290009/appartement-%C3%A0-louer-%C3%A0-ben-serguaou-4-pi%C3%A8ces-confortables-meubl%C3%A9",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 75,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "314": {
+        "url": "https://www.mubawab.ma/fr/a/8288886/appartement-bien-equipee",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 76,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "311": {
+        "url": "https://www.mubawab.ma/fr/a/8273565/tr%C3%A8s-bel-appartement-en-location-%C3%A0-hay-mohammadi-2-belles-chambres-bien-meubl%C3%A9",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "313": {
+        "url": "https://www.mubawab.ma/fr/a/8215455/superbe-appartement-%C3%A0-louer-%C3%A0-hay-salam-surface-totale-72-m%C2%B2-bien-meubl%C3%A9",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 72,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "315": {
+        "url": "https://www.mubawab.ma/fr/a/8287895/bel-appartement-en-location-%C3%A0-taddart-superficie-90-m%C2%B2-bien-meubl%C3%A9-",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Taddart",
+        "city": "Agadir"
+    },
+    "316": {
+        "url": "https://www.mubawab.ma/fr/a/8287599/louez-cet-appartement-%C3%A0-talborjt-surface-totale-100-m%C2%B2-bien-meubl%C3%A9-",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "318": {
+        "url": "https://www.mubawab.ma/fr/a/8287588/superbe-appartement-%C3%A0-louer-%C3%A0-talborjt-surface-de-100-m%C2%B2-meubl%C3%A9-",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "317": {
+        "url": "https://www.mubawab.ma/fr/a/8287598/bel-appartement-en-location-%C3%A0-hay-mohammadi-superficie-100-m%C2%B2-meubl%C3%A9-",
+        "price": 300.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "319": {
+        "url": "https://www.mubawab.ma/fr/a/8287498/meilleur-appartement-%C3%A0-louer-%C3%A0-agadir-fonti",
+        "price": 485.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "321": {
+        "url": "https://www.mubawab.ma/fr/a/8268458/appartement-en-location-%C3%A0-founti-superficie-100-m%C2%B2-meubl%C3%A9",
+        "price": 438.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "320": {
+        "url": "https://www.mubawab.ma/fr/a/8287286/je-mets-a-cher-client-une-appartement-a-louer",
+        "price": 499.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "322": {
+        "url": "https://www.mubawab.ma/fr/a/8287041/appartement-%C3%A0-louer-%C3%A0-talborjt-2-pi%C3%A8ces-confortables-meubl%C3%A9-",
+        "price": 450.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "324": {
+        "url": "https://www.mubawab.ma/fr/a/8192350/tr%C3%A8s-bel-appartement-en-location-%C3%A0-amicales-5-pi%C3%A8ces-confortables-bien-meubl%C3%A9",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 86,
+        "district": "Amicales",
+        "city": "Agadir"
+    },
+    "326": {
+        "url": "https://www.mubawab.ma/fr/a/8285214/tr%C3%A8s-bel-appartement-en-location-%C3%A0-secteur-touristique-2-pi%C3%A8ces-confortables-bien-meubl%C3%A9-",
+        "price": 500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "325": {
+        "url": "https://www.mubawab.ma/fr/a/7990871/location-d-un-appartement-%C3%A0-hay-al-farah",
+        "price": 7000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 106,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "327": {
+        "url": "https://www.mubawab.ma/fr/a/8285211/tr%C3%A8s-bel-appartement-en-location-%C3%A0-founti-surface-de-100-m%C2%B2-meubl%C3%A9-",
+        "price": 500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "329": {
+        "url": "https://www.mubawab.ma/fr/a/8284649/appartement-en-location-%C3%A0-secteur-touristique-3-chambres-agr%C3%A9ables-meubl%C3%A9-",
+        "price": 300.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "330": {
+        "url": "https://www.mubawab.ma/fr/a/8266106/appartement-meubl%C3%A9-%C3%A0-assaka-agadir",
+        "price": 3500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 48,
+        "district": "Assaka",
+        "city": "Agadir"
+    },
+    "328": {
+        "url": "https://www.mubawab.ma/fr/a/8284679/appartement-%C3%A0-louer-%C3%A0-port-3-chambres-bien-meubl%C3%A9-",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Port",
+        "city": "Agadir"
+    },
+    "331": {
+        "url": "https://www.mubawab.ma/fr/a/8196625/appartement-en-location-%C3%A0-hay-salam-surface-de-65-m%C2%B2-bien-meubl%C3%A9-il-est-%C3%A0-c%C3%B4t%C3%A9-du-petit-p%C3%A9cheur",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "333": {
+        "url": "https://www.mubawab.ma/fr/a/8279954/location-d-un-appartement-%C3%A0-talborjt-3-chambres-agr%C3%A9ables-meubl%C3%A9",
+        "price": 400.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Talborjt",
+        "city": "Agadir"
+    },
+    "335": {
+        "url": "https://www.mubawab.ma/fr/a/8278996/bel-appartement-meubl%C3%A9-bien-entretenu-contrat-12-mois",
+        "price": 3500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 66,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "332": {
+        "url": "https://www.mubawab.ma/fr/a/8280001/appartement-meubl%C3%A9-de-deux-chambres-%C3%A0-louer",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Lekhiam",
+        "city": "Agadir"
+    },
+    "336": {
+        "url": "https://www.mubawab.ma/fr/a/8067314/appartement-moderne-avec-terasse-et-jardin",
+        "price": 12000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 110,
+        "district": "Riad Salam",
+        "city": "Agadir"
+    },
+    "338": {
+        "url": "https://www.mubawab.ma/fr/a/8261465/%C3%A0-louer-superbe-villa-moderne-avec-piscine-priv%C3%A9e",
+        "price": 20000.0,
+        "number_of_bedrooms": 5,
+        "number_of_bathrooms": 4,
+        "house_size": 300,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "339": {
+        "url": "https://www.mubawab.ma/fr/a/8276412/louez-cet-appartement-%C3%A0-hay-al-farah-2-chambres-agr%C3%A9ables-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "340": {
+        "url": "https://www.mubawab.ma/fr/a/8275928/appartement-meubl%C3%A9-hs-126-m2-islan-location-longue",
+        "price": 8000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 126,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "341": {
+        "url": "https://www.mubawab.ma/fr/a/8275511/appartement-f3-%C3%A0-louer-meubl%C3%A9-%C3%A0-miftah-sahil-anza",
+        "price": 4500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "343": {
+        "url": "https://www.mubawab.ma/fr/a/8275287/villa-de-luxe-avec-piscine-%C3%A0-louer",
+        "price": 30000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 3,
+        "house_size": 300,
+        "district": "Taddart",
+        "city": "Agadir"
+    },
+    "345": {
+        "url": "https://www.mubawab.ma/fr/a/8274723/louez-cet-appartement-%C3%A0-al-wifaq-2-belles-chambres-bien-meubl%C3%A9",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Al Wifaq",
+        "city": "Agadir"
+    },
+    "344": {
+        "url": "https://www.mubawab.ma/fr/a/7909006/appartement-%C3%A0-louer-%C3%A0-hay-salam-3-pi%C3%A8ces-confortables-meubl%C3%A9",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 74,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "342": {
+        "url": "https://www.mubawab.ma/fr/a/8271906/villa-a-louer",
+        "price": 3500.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 4,
+        "house_size": 250,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "346": {
+        "url": "https://www.mubawab.ma/fr/a/8274720/appartement-en-location-%C3%A0-al-wifaq-3-pi%C3%A8ces-bien-meubl%C3%A9",
+        "price": 250.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 62,
+        "district": "Al Wifaq",
+        "city": "Agadir"
+    },
+    "348": {
+        "url": "https://www.mubawab.ma/fr/a/8274352/louez-cet-appartement-%C3%A0-riad-salam-2-chambres-tv",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 75,
+        "district": "Riad Salam",
+        "city": "Agadir"
+    },
+    "349": {
+        "url": "https://www.mubawab.ma/fr/a/8274209/louez-cet-appartement-%C3%A0-tilila-superficie-82-m%C2%B2-bien-meubl%C3%A9",
+        "price": 950.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 82,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "350": {
+        "url": "https://www.mubawab.ma/fr/a/8274194/appartement-en-location-%C3%A0-tamraght-3-grandes-pi%C3%A8ces-meubl%C3%A9",
+        "price": 4500.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "351": {
+        "url": "https://www.mubawab.ma/fr/a/8274143/appartement-%C3%A0-louer-%C3%A0-agadir-hay-charaf-95m2",
+        "price": 7700.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 95,
+        "district": "Charaf",
+        "city": "Agadir"
+    },
+    "352": {
+        "url": "https://www.mubawab.ma/fr/a/8273774/appartement-en-location-%C3%A0-tamraght-3-pi%C3%A8ces-confortables-meubl%C3%A9",
+        "price": 4500.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "354": {
+        "url": "https://www.mubawab.ma/fr/a/8273122/louez-cet-appartement-%C3%A0-hay-al-farah-3-belles-chambres-meubl%C3%A9",
+        "price": 5900.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "353": {
+        "url": "https://www.mubawab.ma/fr/a/8273668/bel-appartement-en-location-%C3%A0-hay-al-farah-2-pi%C3%A8ces-confortables-bien-meubl%C3%A9",
+        "price": 200.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 60,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "356": {
+        "url": "https://www.mubawab.ma/fr/a/8271630/superbe-appartement-%C3%A0-louer-%C3%A0-tilila-3-grandes-pi%C3%A8ces-meubl%C3%A9",
+        "price": 4200.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "357": {
+        "url": "https://www.mubawab.ma/fr/a/8271498/bel-appartement-en-location-%C3%A0-hay-salam-2-belles-chambres-meubl%C3%A9",
+        "price": 200.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 60,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "358": {
+        "url": "https://www.mubawab.ma/fr/a/8268964/appartement-%C3%A0-louer-%C3%A0-ville-nouvelle-superficie-69-m%C2%B2-bien-meubl%C3%A9",
+        "price": 450.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 69,
+        "district": "Ville Nouvelle",
+        "city": "Agadir"
+    },
+    "359": {
+        "url": "https://www.mubawab.ma/fr/a/8268894/louez-cet-appartement-%C3%A0-founti-2-chambres-meubl%C3%A9",
+        "price": 450.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "361": {
+        "url": "https://www.mubawab.ma/fr/a/8267677/%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%D9%8A%D9%88-%D9%84%D9%84%D9%83%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D8%AD%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D9%85%D8%AF%D9%8A-%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D8%A7%D8%B3%D9%84%D8%A7%D9%86",
+        "price": 350.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "362": {
+        "url": "https://www.mubawab.ma/fr/a/7792208/appartement-meubl%C3%A9-%C3%A0-louer-%C3%A0-agadir-tilila",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "364": {
+        "url": "https://www.mubawab.ma/fr/a/8266490/appartement-%C3%A0-louer-%C3%A0-hay-salam-2-chambres-bien-meubl%C3%A9",
+        "price": 200.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 60,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "365": {
+        "url": "https://www.mubawab.ma/fr/a/8263658/appartement-%C3%A0-louer-%C3%A0-hay-mohammadi-surface-de-90-m%C2%B2-cuisine-%C3%A9quip%C3%A9e",
+        "price": 6500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 90,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "367": {
+        "url": "https://www.mubawab.ma/fr/a/8262316/appartement-%C3%A0-louer-145-m%C2%B2-3-chambres-tilila-agadir",
+        "price": 8000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 2,
+        "house_size": 145,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "366": {
+        "url": "https://www.mubawab.ma/fr/a/8264913/appartement-de-luxe-%C3%A0-agadir-bay-avec-piscine-et-ascenseur",
+        "price": 695.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "368": {
+        "url": "https://www.mubawab.ma/fr/a/8261444/appartement-%C3%A0-louer-154-m%C2%B2-3-chambres-hay-essalam-agadir",
+        "price": 9000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 3,
+        "house_size": 154,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "370": {
+        "url": "https://www.mubawab.ma/fr/a/8259952/tr%C3%A8s-bel-appartement-en-location-%C3%A0-hay-al-farah-1-belle-chambre-bien-meubl%C3%A9",
+        "price": 600.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 2,
+        "house_size": 73,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "371": {
+        "url": "https://www.mubawab.ma/fr/a/8258486/appartement-%C3%A0-louer-%C3%A0-hay-houda-2-belles-chambres",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 146,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "369": {
+        "url": "https://www.mubawab.ma/fr/a/8260268/villa-%C3%A0-louer-579-m%C2%B2-4-chambres-siusse-agadir",
+        "price": 18000.0,
+        "number_of_bedrooms": 4,
+        "number_of_bathrooms": 2,
+        "house_size": 579,
+        "district": "Siusse",
+        "city": "Agadir"
+    },
+    "372": {
+        "url": "https://www.mubawab.ma/fr/a/8258443/appart-vide-a-louer-a-agadir-bay",
+        "price": 11500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 84,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "373": {
+        "url": "https://www.mubawab.ma/fr/a/8257232/location-d-un-appartement-%C3%A0-hay-salam-surface-de-60-m%C2%B2-bien-meubl%C3%A9",
+        "price": 200.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 60,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "374": {
+        "url": "https://www.mubawab.ma/fr/a/8256585/appartement-en-location",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 54,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "375": {
+        "url": "https://www.mubawab.ma/fr/a/8149505/appartement-a-louer-quotidiennement-pour-famille",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "376": {
+        "url": "https://www.mubawab.ma/fr/a/8253827/appartement-en-location-%C3%A0-abattoirs-2-pi%C3%A8ces-confortables-bien-meubl%C3%A9",
+        "price": 300.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Abattoirs",
+        "city": "Agadir"
+    },
+    "378": {
+        "url": "https://www.mubawab.ma/fr/a/8253150/appartement-raffin%C3%A9-au-style-oriental",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 120,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "377": {
+        "url": "https://www.mubawab.ma/fr/a/8253529/tr%C3%A8s-bel-appartement-en-location-%C3%A0-hay-salam-surface-de-70-m%C2%B2-meubl%C3%A9",
+        "price": 400.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Hay Al Farah",
+        "city": "Agadir"
+    },
+    "379": {
+        "url": "https://www.mubawab.ma/fr/a/8251346/appartement-en-location-hay-el-houda-%C3%A0-agadir",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 74,
+        "district": "Hay Houda",
+        "city": "Agadir"
+    },
+    "380": {
+        "url": "https://www.mubawab.ma/fr/a/8250968/superbe-appartement-a-louer-langue-dur%C3%A9e-pour-familles-couples-mari%C3%A9s-ou-filles",
+        "price": 3500.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 78,
+        "district": "Hay Qods",
+        "city": "Agadir"
+    },
+    "381": {
+        "url": "https://www.mubawab.ma/fr/a/8244376/tr%C3%A8s-bel-appartement-en-location-%C3%A0-cit%C3%A9-adrar-superficie-65-m%C2%B2-meubl%C3%A9",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "382": {
+        "url": "https://www.mubawab.ma/fr/a/8241768/appartement-en-location-%C3%A0-hay-mohammadi-surface-de-55-m%C2%B2",
+        "price": 450.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 55,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "383": {
+        "url": "https://www.mubawab.ma/fr/a/8246370/louez-cet-appartement-%C3%A0-haut-founty-1-chambre",
+        "price": 5000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 52,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "386": {
+        "url": "https://www.mubawab.ma/fr/a/8245331/tr%C3%A8s-bel-appartement-en-location-%C3%A0-founti-3-chambres-bien-meubl%C3%A9",
+        "price": 13000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 3,
+        "house_size": 200,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "385": {
+        "url": "https://www.mubawab.ma/fr/a/8245556/tr%C3%A8s-bel-appartement-en-location-%C3%A0-anahda-2-chambres-meubl%C3%A9",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 86,
+        "district": "Anahda",
+        "city": "Agadir"
+    },
+    "384": {
+        "url": "https://www.mubawab.ma/fr/a/8242364/appartement-veut-mer-pour-famille",
+        "price": 700.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "387": {
+        "url": "https://www.mubawab.ma/fr/a/8245281/appartement-%C3%A0-louer-meubl%C3%A9-%C3%A0-l-avenue-des-far-3-pi%C3%A8ces-confortables",
+        "price": 600.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 85,
+        "district": "Taddart",
+        "city": "Agadir"
+    },
+    "389": {
+        "url": "https://www.mubawab.ma/fr/a/8244538/appartement-en-location-%C3%A0-hay-salam-surface-de-65-m%C2%B2-porte-blind%C3%A9e-antenne-parabolique",
+        "price": 3000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "388": {
+        "url": "https://www.mubawab.ma/fr/a/8245022/appartement-en-location-%C3%A0-hay-salam-2-pi%C3%A8ces-meubl%C3%A9",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 46,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "390": {
+        "url": "https://www.mubawab.ma/fr/a/8243760/tr%C3%A8s-propre-appartement-meubl%C3%A9",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "391": {
+        "url": "https://www.mubawab.ma/fr/a/8243759/appartement-lumineux",
+        "price": 15000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 90,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "392": {
+        "url": "https://www.mubawab.ma/fr/a/8242974/appartement-meubl%C3%A9-%C3%A0-lou%C3%A9-al-wifaq",
+        "price": 5500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Al Wifaq",
+        "city": "Agadir"
+    },
+    "393": {
+        "url": "https://www.mubawab.ma/fr/a/8242713/bel-appart-%C3%A0-agadir",
+        "price": 450.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Ben Serguaou",
+        "city": "Agadir"
+    },
+    "394": {
+        "url": "https://www.mubawab.ma/fr/a/8242657/appartement-meubl%C3%A9",
+        "price": 3000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "397": {
+        "url": "https://www.mubawab.ma/fr/a/8239603/appartement-meubl%C3%A9-%C3%A0-la-marina",
+        "price": 20000.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 90,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "395": {
+        "url": "https://www.mubawab.ma/fr/a/8242641/tr%C3%A8s-propre-appartement-meubl%C3%A9",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Tilila",
+        "city": "Agadir"
+    },
+    "396": {
+        "url": "https://www.mubawab.ma/fr/a/8239636/bel-appartement-avenue-mohamed5",
+        "price": 7000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 100,
+        "district": "Ville Nouvelle",
+        "city": "Agadir"
+    },
+    "398": {
+        "url": "https://www.mubawab.ma/fr/a/8238458/appartement-bien-%C3%A9quip%C3%A9-a-louer",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 80,
+        "district": "Haut Founty",
+        "city": "Agadir"
+    },
+    "399": {
+        "url": "https://www.mubawab.ma/fr/a/8213936/bel-appartement-%C3%A0-louer",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 80,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "400": {
+        "url": "https://www.mubawab.ma/fr/a/8238115/louez-cet-appartement-%C3%A0-extension-dakhla-superficie-59-m%C2%B2-bien-meubl%C3%A9",
+        "price": 350.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 59,
+        "district": "Extension Dakhla",
+        "city": "Agadir"
+    },
+    "401": {
+        "url": "https://www.mubawab.ma/fr/a/8237685/bel-appartement-meubl%C3%A9-au-c%C5%93ur-de-hay-mohammadi",
+        "price": 4500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 70,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "403": {
+        "url": "https://www.mubawab.ma/fr/a/8206475/meubl%C3%A9-%C3%A0-louer-%C3%A0-l-ann%C3%A9e-%C3%A0-souk-el-had",
+        "price": 6000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 100,
+        "district": "Hay Hassani",
+        "city": "Agadir"
+    },
+    "405": {
+        "url": "https://www.mubawab.ma/fr/a/8228340/appartement-%C3%A0-louer-%C3%A0-hay-salam-agadir-bien-%C3%A9quip%C3%A9",
+        "price": 4000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 68,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "402": {
+        "url": "https://www.mubawab.ma/fr/a/8236710/location-d-un-appartement-%C3%A0-zone-industrielle-agadir-superficie-60-m%C2%B2-meubl%C3%A9",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 60,
+        "district": "Zone Industrielle Agadir",
+        "city": "Agadir"
+    },
+    "406": {
+        "url": "https://www.mubawab.ma/fr/a/8080508/appartement-cosy-avec-vue-piscine-hay-mohamadi",
+        "price": 5500.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 57,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "408": {
+        "url": "https://www.mubawab.ma/fr/a/8219069/appartement-%C3%A0-louer-%C3%A0-founti-superficie-100-m%C2%B2-meubl%C3%A9",
+        "price": 850.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 100,
+        "district": "Founti",
+        "city": "Agadir"
+    },
+    "407": {
+        "url": "https://www.mubawab.ma/fr/a/8158578/louez-cet-appartement-%C3%A0-hay-salam-surface-de-48-m%C2%B2-meubl%C3%A9",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 48,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "410": {
+        "url": "https://www.mubawab.ma/fr/a/8211138/bel-appartement-%C3%A0-louer-par-jour-%C3%A0-adrar-agadir",
+        "price": 400.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 54,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "409": {
+        "url": "https://www.mubawab.ma/fr/a/8218867/appartement-a-loyer-meuble%C3%A8",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 50,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "411": {
+        "url": "https://www.mubawab.ma/fr/a/8210156/appartement-meubl%C3%A9-%C3%A0-louer-longue-dur%C3%A9e",
+        "price": 35000.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 52,
+        "district": "Taddart Anza",
+        "city": "Agadir"
+    },
+    "413": {
+        "url": "https://www.mubawab.ma/fr/a/8160202/superbe-appartement-%C3%A0-louer-%C3%A0-hay-mohammadi-superficie-1600-m%C2%B2-bien-meubl%C3%A9",
+        "price": 600.0,
+        "number_of_bedrooms": 1,
+        "number_of_bathrooms": 1,
+        "house_size": 45,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "414": {
+        "url": "https://www.mubawab.ma/fr/a/8090646/logement-situ%C3%A9-dans-un-quartier-tr%C3%A8s-calme-et-s%C3%A9curis%C3%A9",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 130,
+        "district": "Amicales",
+        "city": "Agadir"
+    },
+    "415": {
+        "url": "https://www.mubawab.ma/fr/a/8201964/appartement-%C3%A0-louer-%C3%A0-anza-2-chambres-agr%C3%A9ables-bien-meubl%C3%A9",
+        "price": 250.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "416": {
+        "url": "https://www.mubawab.ma/fr/a/8189928/superbe-appartement-%C3%A0-louer-%C3%A0-hay-salam-surface-de-72-m%C2%B2-bien-meubl%C3%A9",
+        "price": 350.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 72,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "418": {
+        "url": "https://www.mubawab.ma/fr/a/8170216/appartement-en-location-%C3%A0-anza-2-chambres-meubl%C3%A9",
+        "price": 150.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 55,
+        "district": "Anza",
+        "city": "Agadir"
+    },
+    "417": {
+        "url": "https://www.mubawab.ma/fr/a/8189518/bel-appartement-en-location-%C3%A0-hay-mohammadi-surface-totale-50-m%C2%B2-antenne-parabolique-et-porte-blind%C3%A9e",
+        "price": 700.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 3,
+        "house_size": 50,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "419": {
+        "url": "https://www.mubawab.ma/fr/a/8168681/tassnime-appart-location-journali%C3%A8re",
+        "price": 500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 60,
+        "district": "Tikiouine",
+        "city": "Agadir"
+    },
+    "421": {
+        "url": "https://www.mubawab.ma/fr/a/7753366/tr%C3%A8s-belle-appartement-meubl%C3%A9-%C3%A0-louer",
+        "price": 200.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 58,
+        "district": "Cit\u00e9 Adrar",
+        "city": "Agadir"
+    },
+    "420": {
+        "url": "https://www.mubawab.ma/fr/a/8159934/appartement-rez-de-chauss%C3%A9e-%C3%A0-salam-agadir",
+        "price": 5000.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 65,
+        "district": "Hay Salam",
+        "city": "Agadir"
+    },
+    "422": {
+        "url": "https://www.mubawab.ma/fr/a/8128710/superbe-appartement-%C3%A0-louer-%C3%A0-hay-mohammadi-3-pi%C3%A8ces-bien-meubl%C3%A9",
+        "price": 200.0,
+        "number_of_bedrooms": 3,
+        "number_of_bathrooms": 1,
+        "house_size": 76,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "423": {
+        "url": "https://www.mubawab.ma/fr/a/8108778/superbe-appartement-%C3%A0-louer-%C3%A0-hay-mohammadi-2-chambres-agr%C3%A9ables-bien-meubl%C3%A9",
+        "price": 449.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 120,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "425": {
+        "url": "https://www.mubawab.ma/fr/a/8097918/appartement-en-location-%C3%A0-secteur-touristique-surface-de-120-m%C2%B2-meubl%C3%A9",
+        "price": 480.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 2,
+        "house_size": 110,
+        "district": "Secteur Touristique",
+        "city": "Agadir"
+    },
+    "424": {
+        "url": "https://www.mubawab.ma/fr/a/8097958/appartement-en-location-%C3%A0-hay-mohammadi-surface-de-120-m%C2%B2-bien-meubl%C3%A9",
+        "price": 450.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 3,
+        "house_size": 120,
+        "district": "Hay Mohammadi",
+        "city": "Agadir"
+    },
+    "426": {
+        "url": "https://www.mubawab.ma/fr/a/7984487/super-appartement-2-chambre-%C3%A0-sonaba",
+        "price": 7500.0,
+        "number_of_bedrooms": 2,
+        "number_of_bathrooms": 1,
+        "house_size": 70,
+        "district": "Founti",
+        "city": "Agadir"
+    }
+}
