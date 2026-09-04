@@ -12,7 +12,7 @@ from sklearn.metrics import root_mean_squared_error
 def train_ridge(X_train, y_train, random_state=42):
     ridge_ttr = TransformedTargetRegressor(
         regressor=Ridge(max_iter=10000),
-        func=np.logp,
+        func=np.log,
         inverse_func=np.exp
     )
     param_dist = {
@@ -28,7 +28,7 @@ def train_ridge(X_train, y_train, random_state=42):
 def train_lasso(X_train, y_train, random_state=42):
     lasso_ttr = TransformedTargetRegressor(
         regressor=Lasso(max_iter=10000),
-        func=np.logp,
+        func=np.log,
         inverse_func=np.exp
     )
     param_dist = {
