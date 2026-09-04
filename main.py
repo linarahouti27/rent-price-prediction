@@ -8,9 +8,13 @@ from src.models.train import (
 )
 from src.models.evaluate import compute_metrics, plot_predicted_vs_actual
 import pandas as pd
+import mlflow
+import mlflow.sklearn
+from prefect import task, flow
 
-def main():
-    # 1. Load and clean raw data
+
+@task(retries=2, retry_delay_seconds=10)
+def load_and_clean_data():
     folder_path_avito = r"data\raw\avito"
     df_avito = load_files(folder_path_avito)
     folder_path_mubawab = r"data\raw\mubawab"
@@ -19,23 +23,32 @@ def main():
     df = drop_missing_rows(df)
     df['house_type'] = df['url'].apply(extract_house_type)
     df = coerce_dtypes(df)
+    return df
 
-    # 2. Split
+
+@task
+def split_data(df):
     df['split'] = df['url'].apply(hash_split)
     train_set = df[df['split'] == 'train']
     test_set = df[df['split'] == 'test']
+    return train_set, test_set
 
-    # 3. Sanity filtering (fit on train only)
+
+@task
+def apply_sanity_filtering(train_set, test_set):
     bounds = fit_sanity_bounds(train_set)
     train_set, _ = apply_sanity_filter(train_set, bounds)
     test_set, _ = apply_sanity_filter(test_set, bounds)
+    return train_set, test_set
 
+
+@task
+def build_features(train_set, test_set):
     X_train_raw = train_set.drop(columns=["price"])
     y_train = train_set["price"]
     X_test_raw = test_set.drop(columns=["price"])
     y_test = test_set["price"]
 
-    # 4. Text cleaning + preprocessing pipeline
     cleaning_pipeline = build_cleaning_pipeline()
     X_train_clean = cleaning_pipeline.fit_transform(X_train_raw)
     X_test_clean = cleaning_pipeline.transform(X_test_raw)
@@ -44,20 +57,55 @@ def main():
     X_train = preprocessor.fit_transform(X_train_clean, y_train)
     X_test = preprocessor.transform(X_test_clean)
 
-    # 5. Train models
-    results = {}
+    return X_train, y_train, X_test, y_test
 
+
+@task(retries=1)
+def train_random_forest_task(X_train, y_train):
     rf_search = train_random_forest(X_train, y_train)
-    results['RandomForest'] = rf_search.best_estimator_
+    return rf_search.best_estimator_, rf_search.best_params_
 
+
+@task(retries=1)
+def train_xgboost_task(X_train, y_train):
     best_lr, best_n_est, _ = find_learning_rate_and_n_estimators(X_train, y_train)
     xgb_search = train_xgboost(X_train, y_train, n_estimators=best_n_est, learning_rate=best_lr)
-    results['XGBoost'] = xgb_search.best_estimator_
+    best_params = {**xgb_search.best_params_, 'learning_rate': best_lr, 'n_estimators': best_n_est}
+    return xgb_search.best_estimator_, best_params
 
-    # 6. Evaluate
-    for name, model in results.items():
-        y_pred = model.predict(X_test)
-        print(name, compute_metrics(y_test, y_pred))
+
+@task
+def evaluate_and_log(name, model, params, X_test, y_test):
+    y_pred = model.predict(X_test)
+    metrics = compute_metrics(y_test, y_pred)
+    print(name, metrics)
+
+    with mlflow.start_run(run_name=name):
+        mlflow.log_params(params)
+        mlflow.log_metrics(metrics)
+        mlflow.sklearn.log_model(model, name)
+
+    return metrics
+
+
+@flow(name="rent-price-training-pipeline")
+def main():
+    mlflow.set_experiment("rent-price-prediction")
+
+    df = load_and_clean_data()
+    train_set, test_set = split_data(df)
+    train_set, test_set = apply_sanity_filtering(train_set, test_set)
+    X_train, y_train, X_test, y_test = build_features(train_set, test_set)
+
+    # These two run in parallel — Prefect submits both and waits for results
+    rf_future = train_random_forest_task.submit(X_train, y_train)
+    xgb_future = train_xgboost_task.submit(X_train, y_train)
+
+    rf_model, rf_params = rf_future.result()
+    xgb_model, xgb_params = xgb_future.result()
+
+    evaluate_and_log("RandomForest", rf_model, rf_params, X_test, y_test)
+    evaluate_and_log("XGBoost", xgb_model, xgb_params, X_test, y_test)
 
 
 if __name__ == "__main__":
