@@ -69,7 +69,7 @@ def train_random_forest(X_train, y_train, random_state=42):
         'max_samples': uniform(0.5, 0.5),
     }
     search = RandomizedSearchCV(
-        RandomForestRegressor(random_state=random_state, n_jobs=-1),
+        RandomForestRegressor(random_state=random_state, n_jobs=1),
         param_dist, n_iter=100, cv=5,
         scoring='neg_root_mean_squared_error', random_state=random_state, n_jobs=-1
     )
@@ -90,7 +90,7 @@ def find_learning_rate_and_n_estimators(X_train, y_train, learning_rates=(0.01, 
             n_estimators=3000,
             learning_rate=lr,
             random_state=random_state,
-            n_jobs=-1,
+            n_jobs=1,
             early_stopping_rounds=50,
             eval_metric='rmse'
         )
@@ -120,7 +120,7 @@ def train_xgboost(X_train, y_train, n_estimators, learning_rate, random_state=42
     }
     model = XGBRegressor(
         n_estimators=n_estimators, learning_rate=learning_rate,
-        random_state=random_state, n_jobs=-1
+        random_state=random_state, n_jobs=1
     )
     search = RandomizedSearchCV(
         model, param_dist, n_iter=150, cv=5,

@@ -15,9 +15,9 @@ from prefect import task, flow
 
 @task(retries=2, retry_delay_seconds=10)
 def load_and_clean_data():
-    folder_path_avito = r"data\raw\avito"
+    folder_path_avito = "data/raw/avito"
     df_avito = load_files(folder_path_avito)
-    folder_path_mubawab = r"data\raw\mubawab"
+    folder_path_mubawab = "data/raw/mubawab"
     df_mubawab = load_files(folder_path_mubawab)
     df = pd.concat([df_avito, df_mubawab], ignore_index=True)
     df = drop_missing_rows(df)
@@ -83,7 +83,10 @@ def evaluate_and_log(name, model, params, X_test, y_test):
     with mlflow.start_run(run_name=name):
         mlflow.log_params(params)
         mlflow.log_metrics(metrics)
-        mlflow.sklearn.log_model(model, name)
+        if name == 'XGBoost':
+            mlflow.xgboost.log_model(model, name)
+        else:
+            mlflow.sklearn.log_model(model, name)
 
     return metrics
 
@@ -97,13 +100,16 @@ def main():
     train_set, test_set = apply_sanity_filtering(train_set, test_set)
     X_train, y_train, X_test, y_test = build_features(train_set, test_set)
 
-    # These two run in parallel — Prefect submits both and waits for results
-    rf_future = train_random_forest_task.submit(X_train, y_train)
-    xgb_future = train_xgboost_task.submit(X_train, y_train)
+    print('data loaded and cleaned!')
 
-    rf_model, rf_params = rf_future.result()
-    xgb_model, xgb_params = xgb_future.result()
-
+    # Sequential: each model's search gets the full 2 cores to itself,
+    # instead of two multi-core searches competing for the same cores at once
+    print('training random forest!')
+    rf_model, rf_params = train_random_forest_task(X_train, y_train)
+    print('done training random forest!')
+    print('training xgboost!')
+    xgb_model, xgb_params = train_xgboost_task(X_train, y_train)
+    print('done training xgboost!')
     evaluate_and_log("RandomForest", rf_model, rf_params, X_test, y_test)
     evaluate_and_log("XGBoost", xgb_model, xgb_params, X_test, y_test)
 
