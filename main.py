@@ -7,9 +7,9 @@ from src.models.train import (
     train_random_forest, find_learning_rate_and_n_estimators, train_xgboost
 )
 from src.models.evaluate import compute_metrics, plot_predicted_vs_actual
+from src.models.inference_pipeline import RentPricePipeline
 import pandas as pd
 import mlflow
-import mlflow.sklearn
 from prefect import task, flow
 
 
@@ -57,7 +57,7 @@ def build_features(train_set, test_set):
     X_train = preprocessor.fit_transform(X_train_clean, y_train)
     X_test = preprocessor.transform(X_test_clean)
 
-    return X_train, y_train, X_test, y_test
+    return X_train, y_train, X_test, y_test, cleaning_pipeline, preprocessor
 
 
 @task(retries=1)
@@ -75,18 +75,17 @@ def train_xgboost_task(X_train, y_train):
 
 
 @task
-def evaluate_and_log(name, model, params, X_test, y_test):
+def evaluate_and_log(name, model, params, X_test, y_test, cleaning_pipeline, preprocessor):
     y_pred = model.predict(X_test)
     metrics = compute_metrics(y_test, y_pred)
     print(name, metrics)
 
+    bundled_pipeline = RentPricePipeline(cleaning_pipeline, preprocessor, model)
+
     with mlflow.start_run(run_name=name):
         mlflow.log_params(params)
         mlflow.log_metrics(metrics)
-        if name == 'XGBoost':
-            mlflow.xgboost.log_model(model, name)
-        else:
-            mlflow.sklearn.log_model(model, name)
+        mlflow.pyfunc.log_model(name, python_model=bundled_pipeline)
 
     return metrics
 
@@ -98,20 +97,15 @@ def main():
     df = load_and_clean_data()
     train_set, test_set = split_data(df)
     train_set, test_set = apply_sanity_filtering(train_set, test_set)
-    X_train, y_train, X_test, y_test = build_features(train_set, test_set)
-
-    print('data loaded and cleaned!')
+    X_train, y_train, X_test, y_test, cleaning_pipeline, preprocessor = build_features(train_set, test_set)
 
     # Sequential: each model's search gets the full 2 cores to itself,
     # instead of two multi-core searches competing for the same cores at once
-    print('training random forest!')
     rf_model, rf_params = train_random_forest_task(X_train, y_train)
-    print('done training random forest!')
-    print('training xgboost!')
     xgb_model, xgb_params = train_xgboost_task(X_train, y_train)
-    print('done training xgboost!')
-    evaluate_and_log("RandomForest", rf_model, rf_params, X_test, y_test)
-    evaluate_and_log("XGBoost", xgb_model, xgb_params, X_test, y_test)
+
+    evaluate_and_log("RandomForest", rf_model, rf_params, X_test, y_test, cleaning_pipeline, preprocessor)
+    evaluate_and_log("XGBoost", xgb_model, xgb_params, X_test, y_test, cleaning_pipeline, preprocessor)
 
 
 if __name__ == "__main__":
