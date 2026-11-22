@@ -1,38 +1,42 @@
-import urllib.request, urllib.parse, urllib.error
 import json
-import time
-from bs4 import BeautifulSoup
-import re
-from concurrent.futures import ThreadPoolExecutor, as_completed
 import random
+import re
 import threading
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
+from bs4 import BeautifulSoup
+
 
 def mubawab_scraper(url, file=None):
     links = []
-    if file == None :
+    if file == None:
         known_links = set()
-    else :
-        with open(file, 'r') as f:
+    else:
+        with open(file, "r") as f:
             known_links = set(json.load(f))
-    
+
     html = urllib.request.urlopen(url).read()
-    soup = BeautifulSoup(html, 'html.parser')
+    soup = BeautifulSoup(html, "html.parser")
     url_map = soup.find("input", id="pageUrlMap")
-    pages = json.loads(url_map['value'])
+    pages = json.loads(url_map["value"])
 
     for page in pages:
         try:
             html = urllib.request.urlopen(pages[page]).read()
-        except Exception as e:
+        except (urllib.error.URLError, TimeoutError) as e:
             print(f"Error {e} : page {page} failed")
             continue
 
-        soup = BeautifulSoup(html, 'html.parser')
+        soup = BeautifulSoup(html, "html.parser")
 
         ad_list = soup.find_all("input", class_="adId")
-        links_list = [ad.parent.attrs['linkref'] for ad in ad_list]
+        links_list = [ad.parent.attrs["linkref"] for ad in ad_list]
         new_links = [link for link in links_list if link not in known_links]
-        
+
         if known_links and len(new_links) == 0:
             print(f"{page} pages retrieved, no new links")
             break
@@ -40,15 +44,17 @@ def mubawab_scraper(url, file=None):
         links += new_links
         print(f"page {page} retrieved")
         time.sleep(0.3)
-        
+
     return links
+
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-    "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8"
+    "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8",
 }
 
 discarded_lock = threading.Lock()
+
 
 def log_discarded(discarded_list, index, url, reason):
     with discarded_lock:
@@ -68,7 +74,7 @@ def mubawab_offer_scraper(url, offers_json, index, discarded_list):
         log_discarded(discarded_list, index, url, "timeout")
         return
 
-    soup = BeautifulSoup(html, 'html.parser')
+    soup = BeautifulSoup(html, "html.parser")
 
     offer_info = soup.find("script", type="application/ld+json")
     if offer_info is None:
@@ -84,7 +90,6 @@ def mubawab_offer_scraper(url, offers_json, index, discarded_list):
     # --- hard-required fields: discard the offer if these fail ---
     try:
         price = offer_json["offers"]["price"]
-        house_type = offer_json["itemOffered"]["@type"]
         city = offer_json["itemOffered"]["address"]["addressLocality"]
     except KeyError as e:
         log_discarded(discarded_list, index, url, f"missing_required_field: {e}")
@@ -100,7 +105,9 @@ def mubawab_offer_scraper(url, offers_json, index, discarded_list):
     house_size = offer_json["itemOffered"].get("floorSize", {}).get("value")
 
     if house_size is None:
-        log_discarded(discarded_list, index, url, "missing_house_size")  # logged, not discarded
+        log_discarded(
+            discarded_list, index, url, "missing_house_size"
+        )  # logged, not discarded
     if number_of_bedrooms is None:
         log_discarded(discarded_list, index, url, "missing_bedrooms")
     if number_of_bathrooms is None:
@@ -110,26 +117,29 @@ def mubawab_offer_scraper(url, offers_json, index, discarded_list):
     district = None
     address_tag = soup.find("h3", class_="greyTit")
     if address_tag:
-        address = address_tag.get_text(separator=' ', strip=True)
-        address = re.sub(r'\s+', ' ', address)
+        address = address_tag.get_text(separator=" ", strip=True)
+        address = re.sub(r"\s+", " ", address)
         search = re.search(r"^.*?(?=\s+à)", address)
         if search:
             district = search.group(0)
         else:
-            log_discarded(discarded_list, index, url, f"district_regex_miss: '{address}'")
+            log_discarded(
+                discarded_list, index, url, f"district_regex_miss: '{address}'"
+            )
     else:
         log_discarded(discarded_list, index, url, "no_address_tag")
 
     offers_json[index] = {
-        "url" : url,
+        "url": url,
         "price": price,
         "number_of_bedrooms": number_of_bedrooms,
         "number_of_bathrooms": number_of_bathrooms,
         "house_size": house_size,
         "district": district,
-        "city": city
+        "city": city,
     }
-    
+
+
 def scrape_all_mubawab(urls, max_workers=8):
     offers_json = {}
     discarded_list = []
@@ -140,14 +150,16 @@ def scrape_all_mubawab(urls, max_workers=8):
 
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
         futures = {
-            executor.submit(mubawab_offer_scraper, url, offers_json, i, discarded_list): i
+            executor.submit(
+                mubawab_offer_scraper, url, offers_json, i, discarded_list
+            ): i
             for i, url in enumerate(urls)
         }
         for future in as_completed(futures):
             idx = futures[future]
             try:
                 future.result()
-            except Exception as e:
+            except Exception as e: # noqa: BLE001 - one bad offer must not stop the whole scrape
                 log_discarded(discarded_list, idx, urls[idx], f"unhandled_error: {e}")
 
             with progress_lock:
@@ -156,12 +168,13 @@ def scrape_all_mubawab(urls, max_workers=8):
                     elapsed = time.time() - start_time
                     rate = completed / elapsed
                     remaining = (total - completed) / rate if rate > 0 else 0
-                    print(f"[{completed}/{total}] {rate:.2f} req/s | "
-                          f"elapsed: {elapsed/60:.1f} min | "
-                          f"ETA: {remaining/60:.1f} min remaining")
+                    print(
+                        f"[{completed}/{total}] {rate:.2f} req/s | "
+                        f"elapsed: {elapsed / 60:.1f} min | "
+                        f"ETA: {remaining / 60:.1f} min remaining"
+                    )
 
-    with open("discarded_offers.json", "w", encoding="utf-8") as f:
-        json.dump(discarded_list, f, ensure_ascii=False, indent=2)
-
-    print(f"Scraped: {len(offers_json)} | Discarded/flagged entries: {len(discarded_list)}")
+    print(
+        f"Scraped: {len(offers_json)} | Discarded/flagged entries: {len(discarded_list)}"
+    )
     return offers_json, discarded_list

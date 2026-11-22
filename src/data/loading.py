@@ -1,8 +1,10 @@
-import pandas as pd
 import glob
-import os 
-import json
+import os
+
+import pandas as pd
+
 from src.features.constants import CITY_MAP
+
 
 def infer_city_from_filename(filepath):
     name = os.path.basename(filepath).lower()
@@ -10,6 +12,7 @@ def infer_city_from_filename(filepath):
         if key in name:
             return city
     return None  # flag it instead of silently mislabeling
+
 
 def load_files(folder_path):
     json_files = glob.glob(os.path.join(folder_path, "*.json"))

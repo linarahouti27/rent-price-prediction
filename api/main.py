@@ -1,8 +1,9 @@
 from contextlib import asynccontextmanager
-from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel, Field
+
 import mlflow.pyfunc
 import pandas as pd
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel, Field
 
 MODEL_NAME = "RentPriceModel"  # whatever name you registered it under
 MODEL_URI = f"models:/{MODEL_NAME}@production"  # alias syntax, not the deprecated /Production stage
@@ -25,7 +26,9 @@ app = FastAPI(title="Rent Price Prediction API", lifespan=lifespan)
 class RentInput(BaseModel):
     city: str = Field(..., examples=["Rabat"])
     district: str = Field(..., examples=["Agdal"])
-    house_type: str = Field(..., examples=["appartement"], description="villa, studio, or appartement")
+    house_type: str = Field(
+        ..., examples=["appartement"], description="villa, studio, or appartement"
+    )
     number_of_bedrooms: int = Field(..., ge=0, examples=[2])
     number_of_bathrooms: int = Field(..., ge=0, examples=[1])
     house_size: float = Field(..., gt=0, examples=[85.0])

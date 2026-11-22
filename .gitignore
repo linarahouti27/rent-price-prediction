@@ -10,3 +10,8 @@ data/processed/
 .vscode/
 mlruns/
 mlflow.db
+.venv/
+.pytest\_cache/
+.ruff\_cache/
+mlartifacts/
+model/
