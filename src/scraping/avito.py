@@ -1,27 +1,28 @@
-import requests
-import json
-import time
-from bs4 import BeautifulSoup
+import random
 import re
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-import random
+
+import requests
+from bs4 import BeautifulSoup
 
 from src.scraping.constants import HEADERS
 
+
 def avito_link_scrapper(url):
     page = 1
-    query = {"has_price" : "true", "o" : page}
+    query = {"has_price": "true", "o": page}
     response = requests.get(url, params=query, headers=HEADERS, timeout=10)
     html = response.text
-    soup = BeautifulSoup(html, 'html.parser')
+    soup = BeautifulSoup(html, "html.parser")
     last_page = soup.find("span", class_="sc-17eawzi-2 bxfULL")
     links = set()
     while not last_page:
         a = soup.find_all("a", class_="sc-j5d10c-0 PSCvD")
         if a:
             for ad in a:
-                links.add(ad.attrs['href'])
+                links.add(ad.attrs["href"])
         else:
             print(f"Error on finding posts in page {page}")
         print(f"page {page} retrieved")
@@ -29,14 +30,16 @@ def avito_link_scrapper(url):
         query["o"] = page
         response = requests.get(url, params=query, headers=HEADERS, timeout=10)
         html = response.text
-        soup = BeautifulSoup(html, 'html.parser')
+        soup = BeautifulSoup(html, "html.parser")
         last_page = soup.find("span", class_="sc-17eawzi-2 bxfULL")
         time.sleep(0.5)
     return list(links)
 
+
 def parse_price(text):
     digits = "".join(c for c in text if c.isdigit())
     return int(digits) if digits else None
+
 
 def parse_district_city(text):
     match = re.search(r"^(.*?),\s*(.*)$", text)
@@ -45,6 +48,7 @@ def parse_district_city(text):
     district = match.group(1).strip().title()
     city = match.group(2).strip().title()
     return district, city
+
 
 def avito_offer_scraper(url, index, offers, session):
     time.sleep(random.uniform(0.3, 0.8))
@@ -55,12 +59,12 @@ def avito_offer_scraper(url, index, offers, session):
     except requests.exceptions.RequestException:
         return  # genuine failure — no page content to extract, offer is skipped
 
-    soup = BeautifulSoup(response.content, 'html.parser')
-    categories = ['Chambres', 'Salle de bain', 'Surface habitable', 'Surface totale']
+    soup = BeautifulSoup(response.content, "html.parser")
+    categories = ["Chambres", "Salle de bain", "Surface habitable", "Surface totale"]
 
     offer = {}
 
-    offer['url'] = url
+    offer["url"] = url
     # --- price ---
     price_tag = soup.find("p", class_="sc-1x0vz2r-0 lnEFFR sc-16573058-12 keWYVs")
     offer["price"] = parse_price(price_tag.get_text()) if price_tag else None
@@ -90,7 +94,7 @@ def avito_offer_scraper(url, index, offers, session):
 
     offer.pop("Surface totale")
     offer.pop("Surface habitable")
-    
+
     offer["number_of_bedrooms"] = offer.pop("Chambres")
     offer["number_of_bathrooms"] = offer.pop("Salle de bain")
 
@@ -126,7 +130,7 @@ def avito_post_scraper(links, max_workers=8):
             idx = futures[future]
             try:
                 future.result(timeout=15)
-            except Exception as e:
+            except Exception as e:  # noqa: BLE001 - one bad offer must not stop the whole scrape
                 print(f"[{idx}] Unhandled error: {e}")
 
             with progress_lock:
@@ -135,8 +139,10 @@ def avito_post_scraper(links, max_workers=8):
                     elapsed = time.time() - start_time
                     rate = completed / elapsed if elapsed > 0 else 0
                     remaining = (total - completed) / rate if rate > 0 else 0
-                    print(f"[{completed}/{total}] {rate:.2f} req/s | "
-                          f"elapsed: {elapsed/60:.1f} min | ETA: {remaining/60:.1f} min remaining")
+                    print(
+                        f"[{completed}/{total}] {rate:.2f} req/s | "
+                        f"elapsed: {elapsed / 60:.1f} min | ETA: {remaining / 60:.1f} min remaining"
+                    )
 
     print(f"Scraped: {len(offers)} / {total}")
     return offers

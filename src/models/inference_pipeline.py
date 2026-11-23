@@ -23,7 +23,9 @@ class RentPricePipeline(mlflow.pyfunc.PythonModel):
         # contains the keyword the user actually specified -- this keeps
         # us on the exact same code path used during training.
         if "url" not in df.columns:
-            df["url"] = df["house_type"].apply(lambda t: f"https://placeholder.local/{t}")
+            df["url"] = df["house_type"].apply(
+                lambda t: f"https://placeholder.local/{t}"
+            )
 
         df_clean = self.cleaning_pipeline.transform(df)
         X = self.preprocessor.transform(df_clean)

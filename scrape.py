@@ -1,16 +1,17 @@
 import json
-from src.scraping.mubawab import mubawab_scraper, scrape_all_mubawab
+
 from src.scraping.avito import avito_link_scrapper, avito_post_scraper
+from src.scraping.mubawab import mubawab_scraper, scrape_all_mubawab
 
 MUBAWAB_ENDPOINT = "https://www.mubawab.ma/fr/ct/"
 MUBAWAB_FILTER = "/immobilier-a-louer-all:o:n:sc:apartment-rent,house-rent,villa-rent"
 MUBAWAB_CITIES = ["rabat", "casablanca", "tanger", "marrakech", "agadir"]
 
 AVITO_CITY_URLS = {
-    "agadir" : "https://www.avito.ma/fr/agadir/appartements-%C3%A0_louer",
-    "marrakech" : "https://www.avito.ma/fr/marrakech/appartements-%C3%A0_louer",
-    "rabat" : "https://www.avito.ma/fr/rabat/appartements-%C3%A0_louer",
-    "tanger" : "https://www.avito.ma/fr/tanger/appartements-%C3%A0_louer"
+    "agadir": "https://www.avito.ma/fr/agadir/appartements-%C3%A0_louer",
+    "marrakech": "https://www.avito.ma/fr/marrakech/appartements-%C3%A0_louer",
+    "rabat": "https://www.avito.ma/fr/rabat/appartements-%C3%A0_louer",
+    "tanger": "https://www.avito.ma/fr/tanger/appartements-%C3%A0_louer",
 }
 
 
@@ -28,6 +29,9 @@ def scrape_mubawab():
 
         with open(f"data/raw/mubawab_{ville}_offers.json", "w") as f:
             json.dump(offers, f, indent=4)
+
+        with open(f"data/raw/mubawab_{ville}_discarded.json", "w") as f:
+            json.dump(discarded, f, indent=4)
 
 
 def scrape_avito():
