@@ -1,12 +1,12 @@
 from contextlib import asynccontextmanager
-
+import os
 import mlflow.pyfunc
 import pandas as pd
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 MODEL_NAME = "RentPriceModel"  # whatever name you registered it under
-MODEL_URI = f"models:/{MODEL_NAME}@production"  # alias syntax, not the deprecated /Production stage
+MODEL_URI = os.getenv("MODEL_URI", f"models:/{MODEL_NAME}@production")
 
 ml_models = {}
 
