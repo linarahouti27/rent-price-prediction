@@ -1,5 +1,5 @@
 # Rent Price Prediction in Morocco
-
+![Tests](https://github.com/linarahouti27/rent-price-prediction/actions/workflows/tests.yml/badge.svg)
 This project predicts the monthly rent (in MAD) of a housing unit in five Moroccan cities: Rabat, Casablanca, Marrakech, Tanger and Agadir. The data comes from listings collected on **Avito** and **Mubawab**. The project covers the full chain: data collection, cleaning, modeling, experiment tracking, and serving the model through an API and a web interface.
 
 It was carried out as part of the first-year summer internship at HCP. 
@@ -37,36 +37,48 @@ Random Forest and XGBoost perform equivalently. The gap between them is within n
 
 ```
 rent-price-prediction/
+├── .github/
+│   └── workflows/
+│       └── tests.yml             # CI: ruff + pytest on every push
 ├── .dvc/
-│   └── config                   # DVC remote configuration (DagsHub URL, no credentials)
+│   └── config                    # DVC remote configuration (DagsHub URL, no credentials)
 ├── api/
-│   └── main.py                  # FastAPI app (/predict, /health)
+│   └── main.py                   # FastAPI app (/predict, /health)
 ├── ui/
-│   ├── app.py                   # Streamlit interface
+│   ├── app.py                    # Streamlit interface
 │   └── assets/logo.png
 ├── data/
-│   └── raw.dvc                  # DVC pointer to data/raw/ (not tracked by Git)
+│   └── raw.dvc                   # DVC pointer to data/raw/ (not tracked by Git)
+├── model/                        # Exported production model, for Docker (not tracked by Git)
 ├── src/
 │   ├── data/
-│   │   ├── loading.py           # Loading JSON files
-│   │   ├── splitting.py         # Train/test split by URL hash
-│   │   └── cleaning.py          # Missing values, dtypes, house type, sanity filters
+│   │   ├── loading.py            # Loading JSON files
+│   │   ├── splitting.py          # Train/test split by URL hash
+│   │   └── cleaning.py           # Missing values, dtypes, house type, sanity filters
 │   ├── features/
-│   │   ├── constants.py         # CITY_MAP, DISTRICT_MAP
-│   │   ├── transformers.py      # Custom scikit-learn transformers
-│   │   └── pipeline.py          # Cleaning pipeline and preprocessor
+│   │   ├── constants.py          # CITY_MAP, DISTRICT_MAP
+│   │   ├── transformers.py       # Custom scikit-learn transformers
+│   │   └── pipeline.py           # Cleaning pipeline and preprocessor
 │   ├── models/
-│   │   ├── train.py             # Training and hyperparameter search
-│   │   ├── evaluate.py          # Metrics and plots
-│   │   └── inference_pipeline.py# MLflow pyfunc model (preprocessing + model)
+│   │   ├── train.py              # Training and hyperparameter search
+│   │   ├── evaluate.py           # Metrics and plots
+│   │   └── inference_pipeline.py # MLflow pyfunc model (preprocessing + model)
 │   └── scraping/
-│       ├── constants.py         # HTTP headers
+│       ├── constants.py          # HTTP headers
 │       ├── avito.py
 │       └── mubawab.py
-├── main.py                      # Prefect training flow
-├── scrape.py                    # Data collection script
-├── requirements.txt             # Project dependencies
-└── requirements-dev.txt         # Development tools (pytest, ruff)
+├── tests/
+│   ├── test_data.py              # Cleaning and train/test split
+│   ├── test_features.py          # Custom transformers, including KFoldTargetEncoder
+│   └── test_scraping.py          # Price parsing
+├── .dockerignore                 # Files excluded from the Docker image
+├── Dockerfile                    # Docker image of the API
+├── main.py                       # Prefect training flow
+├── scrape.py                     # Data collection script
+├── pytest.ini                    # pytest configuration
+├── requirements.txt              # Project dependencies
+├── requirements-dev.txt          # Development tools (pytest, ruff)
+└── requirements-api.txt          # Dependencies of the API image
 ```
 
 ---
@@ -202,6 +214,37 @@ streamlit run ui/app.py
 
 The interface sends the form to the API and displays the predicted rent. The API must be running first.
 
+### 5. Run the API with Docker
+
+The API can also run in a Docker container, with no need to install Python or the libraries.
+
+First, export the production model from MLflow into a `model/` folder:
+
+```bash
+python -c "import mlflow; mlflow.artifacts.download_artifacts(artifact_uri='models:/RentPriceModel@production', dst_path='model')"
+```
+
+Then build the image and start the container:
+
+```bash
+docker build -t rent-api .
+docker run -p 8000:8000 rent-api
+```
+
+The API is then available at `http://localhost:8000/docs`, as before.
+The library versions in `requirements-api.txt` must match `model/requirements.txt`.
+
+---
+## Tests
+
+Unit tests cover the cleaning functions, the custom transformers (including the
+leakage protection of `KFoldTargetEncoder`) and price parsing:
+
+```bash
+pytest -v
+```
+
+They run automatically on every push with GitHub Actions, along with `ruff` (linting).
 ---
 
 ## Methodology
@@ -259,7 +302,6 @@ The model logged in MLflow bundles the cleaning pipeline, the preprocessor and t
 - **Underprediction of high rents.** All models underpredict rents above roughly 25,000–30,000 MAD. Errors grow with price. This is explained by data sparsity: fewer than 5% of training listings exceed 30,000 MAD. Sample weighting reduced the error on these properties by about 12%, without improving overall metrics. The unweighted model was kept.
 - **Avito coverage.** The Avito scraping script does not cover Casablanca.
 - **Local MLflow storage.** Runs and models are stored in `mlruns/` and `mlflow.db`, with no remote server. The data is backed up on DagsHub, but the trained models are not.
-- **Tests.** No automated tests are provided yet.
 
 ---
 
