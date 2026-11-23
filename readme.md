@@ -2,7 +2,7 @@
 
 This project predicts the monthly rent (in MAD) of a housing unit in five Moroccan cities: Rabat, Casablanca, Marrakech, Tanger and Agadir. The data comes from listings collected on **Avito** and **Mubawab**. The project covers the full chain: data collection, cleaning, modeling, experiment tracking, and serving the model through an API and a web interface.
 
-It was carried out as part of the first-year summer internship at ENSIAS.
+It was carried out as part of the first-year summer internship at HCP. 
 
 ---
 
@@ -73,7 +73,7 @@ rent-price-prediction/
 
 ## Installation
 
-Requirement: Python 3.13.
+Requirement: Python 3.12.
 
 ```bash
 git clone https://github.com/linarahouti27/rent-price-prediction.git
@@ -265,4 +265,4 @@ The model logged in MLflow bundles the cleaning pipeline, the preprocessor and t
 
 ## Author
 
-Lina Rahouti — engineering student at ENSIAS.
+Lina Rahouti — AI engineering student at ENSIAS.
