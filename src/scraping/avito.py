@@ -130,7 +130,7 @@ def avito_post_scraper(links, max_workers=8):
             idx = futures[future]
             try:
                 future.result(timeout=15)
-            except Exception as e: # noqa: BLE001 - one bad offer must not stop the whole scrape
+            except Exception as e:  # noqa: BLE001 - one bad offer must not stop the whole scrape
                 print(f"[{idx}] Unhandled error: {e}")
 
             with progress_lock:

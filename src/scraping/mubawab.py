@@ -159,7 +159,7 @@ def scrape_all_mubawab(urls, max_workers=8):
             idx = futures[future]
             try:
                 future.result()
-            except Exception as e: # noqa: BLE001 - one bad offer must not stop the whole scrape
+            except Exception as e:  # noqa: BLE001 - one bad offer must not stop the whole scrape
                 log_discarded(discarded_list, idx, urls[idx], f"unhandled_error: {e}")
 
             with progress_lock:

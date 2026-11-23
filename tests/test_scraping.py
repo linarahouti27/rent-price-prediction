@@ -11,4 +11,3 @@ def test_parse_price_empty_string_returns_none():
 
 def test_parse_price_text_without_digits_returns_none():
     assert parse_price("avito") is None
-

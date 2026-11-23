@@ -1,6 +1,4 @@
-import re
 import unicodedata
-from urllib.parse import unquote
 
 import numpy as np
 import pandas as pd
@@ -29,6 +27,7 @@ class TextNormalizer(BaseEstimator, TransformerMixin):
         return (
             unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("utf-8")
         )
+
 
 # --- Step 2: fill missing district, apply per-city mapping ---
 class DistrictMapper(BaseEstimator, TransformerMixin):
