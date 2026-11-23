@@ -1,5 +1,6 @@
 # Rent Price Prediction in Morocco
 ![Tests](https://github.com/linarahouti27/rent-price-prediction/actions/workflows/tests.yml/badge.svg)
+
 This project predicts the monthly rent (in MAD) of a housing unit in five Moroccan cities: Rabat, Casablanca, Marrakech, Tanger and Agadir. The data comes from listings collected on **Avito** and **Mubawab**. The project covers the full chain: data collection, cleaning, modeling, experiment tracking, and serving the model through an API and a web interface.
 
 It was carried out as part of the first-year summer internship at HCP. 
@@ -243,8 +244,8 @@ leakage protection of `KFoldTargetEncoder`) and price parsing:
 ```bash
 pytest -v
 ```
-
 They run automatically on every push with GitHub Actions, along with `ruff` (linting).
+
 ---
 
 ## Methodology
