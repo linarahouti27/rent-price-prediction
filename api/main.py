@@ -1,5 +1,6 @@
-from contextlib import asynccontextmanager
 import os
+from contextlib import asynccontextmanager
+
 import mlflow.pyfunc
 import pandas as pd
 from fastapi import FastAPI, HTTPException
