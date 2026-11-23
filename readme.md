@@ -1,9 +1,10 @@
 # Rent Price Prediction in Morocco
+
 ![Tests](https://github.com/linarahouti27/rent-price-prediction/actions/workflows/tests.yml/badge.svg)
 
 This project predicts the monthly rent (in MAD) of a housing unit in five Moroccan cities: Rabat, Casablanca, Marrakech, Tanger and Agadir. The data comes from listings collected on **Avito** and **Mubawab**. The project covers the full chain: data collection, cleaning, modeling, experiment tracking, and serving the model through an API and a web interface.
 
-It was carried out as part of the first-year summer internship at HCP. 
+It was carried out as part of the first-year summer internship at HCP.
 
 ---
 
@@ -14,6 +15,7 @@ It was carried out as part of the first-year summer internship at HCP.
 - [Installation](#installation)
 - [Data](#data)
 - [Usage](#usage)
+- [Tests](#tests)
 - [Methodology](#methodology)
 - [MLOps Tooling](#mlops-tooling)
 - [Known Limitations](#known-limitations)
@@ -25,7 +27,7 @@ It was carried out as part of the first-year summer internship at HCP.
 Metrics are computed on the test set (about 20% of listings).
 
 | Model | RMSE (MAD) | MAE (MAD) | R² |
-|---|---|---|---|
+|---|---:|---:|---:|
 | Ridge / Lasso / ElasticNet | ≈ 4,850 – 4,930 | ≈ 3,000 | ≈ 0.70 |
 | **Random Forest** | **3,807.0** | **2,432.6** | **0.8015** |
 | XGBoost | 3,847.8 | 2,458.8 | 0.7972 |
@@ -36,7 +38,7 @@ Random Forest and XGBoost perform equivalently. The gap between them is within n
 
 ## Project Structure
 
-```
+```text
 rent-price-prediction/
 ├── .github/
 │   └── workflows/
@@ -104,11 +106,12 @@ pip install -r requirements-dev.txt   # only needed to run the tests and the lin
 ## Data
 
 Raw data is not versioned by Git. It is tracked by **DVC**, and the files are stored on **DagsHub**.
+
 Git only contains a small pointer file, `data/raw.dvc`. It records which version of the data goes with each commit. The address of the storage is in `.dvc/config`.
 
 ### Download the data
 
-1. Get access to the DagsHub repository. 
+1. Get access to the DagsHub repository.
 2. Create a token on DagsHub: green **Remote** button → **Data** → **DVC** tab.
 3. Set up your credentials and download the data:
 
@@ -124,7 +127,7 @@ The `--local` option saves the credentials in `.dvc/config.local`, which is igno
 
 After `dvc pull`, the data is organized as follows:
 
-```
+```text
 data/raw/avito/      # one JSON file of listings per city
 data/raw/mubawab/    # one JSON file of listings per city
 ```
@@ -163,8 +166,11 @@ To keep the Prefect run history, start a dedicated server in a second terminal:
 prefect server start
 ```
 
-> On GitHub Codespaces, first set:
-> `export PREFECT_UI_API_URL="https://${CODESPACE_NAME}-4200.${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}/api"`
+On GitHub Codespaces, first run:
+
+```bash
+export PREFECT_UI_API_URL="https://${CODESPACE_NAME}-4200.${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}/api"
+```
 
 ### 2. Review results and publish a model
 
@@ -173,6 +179,7 @@ mlflow ui
 ```
 
 In the MLflow interface:
+
 1. register the chosen model under the name `RentPriceModel`;
 2. assign the `production` alias to the desired version.
 
@@ -233,17 +240,19 @@ docker run -p 8000:8000 rent-api
 ```
 
 The API is then available at `http://localhost:8000/docs`, as before.
+
 The library versions in `requirements-api.txt` must match `model/requirements.txt`.
 
 ---
+
 ## Tests
 
-Unit tests cover the cleaning functions, the custom transformers (including the
-leakage protection of `KFoldTargetEncoder`) and price parsing:
+Unit tests cover the cleaning functions, the custom transformers (including the leakage protection of `KFoldTargetEncoder`) and price parsing:
 
 ```bash
 pytest -v
 ```
+
 They run automatically on every push with GitHub Actions, along with `ruff` (linting).
 
 ---
@@ -293,6 +302,8 @@ A `ColumnTransformer` then applies one-hot encoding (`drop='first'`) to city and
 | **MLflow** | Tracking of parameters and metrics, model registry |
 | **FastAPI** | Serving the model through a REST API |
 | **Streamlit** | Interface for testing the API |
+| **Docker** | Packaging of the API and the model into a portable image |
+| **GitHub Actions** | Continuous integration: linting and tests on every push |
 
 The model logged in MLflow bundles the cleaning pipeline, the preprocessor and the model (`RentPricePipeline`). The API therefore receives raw input and applies exactly the same transformations as during training.
 
