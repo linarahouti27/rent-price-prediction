@@ -146,7 +146,7 @@ git push
 
 ### Collect the data again
 
-The data can also be collected again with `python scrape.py`. This step is slow and depends on the availability of the websites. TODO: if `scrape.py` still writes its files directly into `data/raw/`, explain here how to move them into `avito/` and `mubawab/`.
+The data can also be collected again with `python scrape.py`. This step is slow and depends on the availability of the websites.
 
 ---
 
